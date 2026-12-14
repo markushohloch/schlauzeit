@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 310">
+<path fill="#8a58b8" stroke="#5b2430" stroke-width="3" d="M176 22C250 6 318 86 316 176C314 254 270 304 226 292C186 280 196 234 200 196C204 158 188 134 166 108C142 76 144 32 176 22Z"/>
+<path fill="#6d429a" d="M224 291C268 302 313 252 315 176C315 164 314 150 311 138C306 214 276 262 208 262C208 276 212 287 224 291Z"/>
+<path fill="none" stroke="#b48bd8" stroke-width="7" stroke-linecap="round" d="M206 46C246 60 272 92 282 130"/>
+<g fill="none" stroke-linecap="round"><path stroke="#5b2430" stroke-width="30" stroke-linecap="butt" d="M20 122H92"/><path stroke="#5b2430" stroke-width="14" d="M90 118C120 116 140 108 170 98M90 124C130 126 150 130 188 134"/><path stroke="#5c82d6" stroke-width="24" stroke-linecap="butt" d="M21.500 122H93"/><path stroke="#5c82d6" stroke-width="8" d="M88 118C120 116 140 108 172 98M88 124C130 126 150 130 190 134"/>
+<path stroke="#5b2430" stroke-width="30" stroke-linecap="butt" d="M20 196H92"/><path stroke="#5b2430" stroke-width="14" d="M90 192C130 190 160 176 198 172M90 200C130 204 160 212 196 220"/><path stroke="#e8505a" stroke-width="24" stroke-linecap="butt" d="M21.500 196H93"/><path stroke="#e8505a" stroke-width="8" d="M88 192C130 190 160 176 200 172M88 200C130 204 160 212 198 220"/></g>
+</svg>

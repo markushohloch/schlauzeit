@@ -49,4 +49,7 @@
 <path class="o" style="--c:#d81f33" d="M26 18C36 36 44 44 44 56A18 18 0 0 1 8 56C8 44 16 36 26 18Z"/>
 <path fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8" d="M15 56a11 11 0 0 0 7 10"/>
 <text x="52" y="52">Blut</text><text class="pz" x="52" y="69"></text></g>
+<g data-k="blutgruppen" class="labels"><rect x="0" y="98" width="132" height="48" fill="transparent"/>
+<path class="o" style="--c:#d81f33" d="M16 104C21 112 25 116 25 122A9 9 0 0 1 7 122C7 116 11 112 16 104Z"/>
+<text x="32" y="120">Blutgruppen</text><text class="pz" x="32" y="137"></text></g>
 </svg>

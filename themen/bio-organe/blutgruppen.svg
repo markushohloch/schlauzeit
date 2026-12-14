@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 350">
+<g stroke="#5b2430" stroke-width="2.500">
+<g fill="#4b7fd6"><path id="d" d="M92 36l11-22h-22z"/><path d="M142 60l22-10-8 22z"/><path d="M42 60l-22-10 8 22z"/><path d="M142 110l22 10-8-22z"/><path d="M42 110l-22 10 8-22z"/><path d="M92 134l11 22h-22z"/></g>
+<g fill="#f2b632"><circle cx="268" cy="25" r="10"/><circle cx="324" cy="56" r="10"/><circle cx="212" cy="56" r="10"/><circle cx="324" cy="114" r="10"/><circle cx="212" cy="114" r="10"/><circle cx="268" cy="145" r="10"/></g>
+<g fill="#4b7fd6"><path d="M92 206l11-22h-22z"/><path d="M142 280l22 10-8-22z"/><path d="M42 280l-22 10 8-22z"/></g>
+<g fill="#f2b632"><circle cx="148" cy="226" r="10"/><circle cx="36" cy="226" r="10"/><circle cx="92" cy="315" r="10"/></g>
+<g fill="#d8323f"><circle cx="92" cy="85" r="50"/><circle cx="268" cy="85" r="50"/><circle cx="92" cy="255" r="50"/><circle cx="268" cy="255" r="50"/></g></g>
+<g fill="#a91f30"><ellipse cx="92" cy="85" rx="28" ry="24"/><ellipse cx="268" cy="85" rx="28" ry="24"/><ellipse cx="92" cy="255" rx="28" ry="24"/><ellipse cx="268" cy="255" rx="28" ry="24"/></g>
+</svg>

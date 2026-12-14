@@ -12,7 +12,8 @@
       "**Aufbau:** zwei **Vorhöfe** und zwei **Kammern**",
       "Die **Herzklappen** sorgen dafür, dass das Blut nur in eine Richtung fließt.",
       "Die **Aorta** ist eine Arterie. Sie bringt sauerstoffreiches Blut in den Körper.",
-      "Die **Hohlvene** ist eine Vene. Sie bringt sauerstoffarmes Blut zurück zum Herzen."
+      "Die **Hohlvene** ist eine Vene. Sie bringt sauerstoffarmes Blut zurück zum Herzen.",
+      "Lachen ist gesund fürs Herz, es baut Stress ab."
     ], "zusatz": ["Die rechte Herzhälfte pumpt Blut zur Lunge, die linke in den Körper."] },
     { "id": "lunge", "titel": "Die Lunge", "fakten": [
       "**Lage:** im Brustkorb",
@@ -30,7 +31,8 @@
       "**Vier Teile:** Großhirn, Zwischenhirn, Kleinhirn und Hirnstamm",
       "**Vier Aufgaben:** Denken und Erinnern, Bewegen, Fühlen, Wahrnehmen",
       "Beim Bewegen schickt es Signale an die Muskeln.",
-      "Beim Wahrnehmen verarbeitet es, was wir sehen, hören, tasten, riechen und schmecken."
+      "Beim Wahrnehmen verarbeitet es, was wir sehen, hören, tasten, riechen und schmecken.",
+      "Die schnellsten Signale sind etwa **430 km/h** schnell."
     ] },
     { "id": "leber", "titel": "Die Leber", "fakten": [
       "**Lage:** rechts im Oberbauch, unterhalb der Rippen",
@@ -49,7 +51,8 @@
       "Das Essen kommt durch die **Speiseröhre** in den Magen.",
       "Dort wird es mit **Magensäure** und **Verdauungssäften** vermischt.",
       "Starke Muskeln mischen den Brei und schieben ihn weiter in den Darm.",
-      "Der erste Teil des Darms nach dem Magen heißt **Zwölffingerdarm**."
+      "Der erste Teil des Darms nach dem Magen heißt **Zwölffingerdarm**.",
+      "Magensäure ist so stark, dass sie sogar manche Metalle angreift."
     ] },
     { "id": "darm", "titel": "Der Darm", "fakten": [
       "**Lage:** im Bauch",
@@ -64,6 +67,8 @@
     ] },
     { "id": "milz", "titel": "Die Milz", "fakten": [
       "**Lage:** in der Nähe des Magens",
+      "**Aussehen:** oval und gewölbt, ein bisschen wie ein Pilz",
+      "Eine **Arterie** bringt Blut hinein, eine **Vene** führt es wieder heraus.",
       "**Aufgabe:** entfernt **alte rote Blutkörperchen** aus dem Blut",
       "Menschen können auch ohne Milz leben."
     ], "zusatz": [
@@ -80,7 +85,9 @@
       "Übrig bleibt **Endharn**, also Urin. Er sammelt sich im **Nierenbecken** und fließt durch die **Harnleiter** zur Blase.",
       "Wer zu wenig trinkt, belastet die Nieren. Gut sind Wasser und ungesüßter Tee.",
       "Man kann mit nur einer Niere leben.",
-      "**Krankheiten:** Nierensteine sind harte Ablagerungen, die stark schmerzen können."
+      "Abfallstoffe entstehen zum Beispiel beim Verdauen und bei der Muskelarbeit.",
+      "**Krankheiten:** Nierensteine sind harte Ablagerungen, die stark schmerzen können. Bei Nierenerkrankungen ist die Filterfunktion gestört.",
+      "**Das schützt Nieren und Blase:** genug trinken, viel Bewegung, wenig Salz. Trinken spült auch Keime aus."
     ] },
     { "id": "blase", "titel": "Die Harnblase", "fakten": [
       "**Lage:** im unteren Bauchraum",
@@ -101,8 +108,28 @@
       "**Arterien** führen Blut vom Herzen weg, **Venen** zum Herzen hin.",
       "**Blutkreislauf:** der Weg des Blutes durch Herz, Lunge und Körper",
       "**Puls:** der Herzschlag, den man an einer Arterie spürt",
-      "**Blutgruppen:** A, B, AB und 0",
       "**Blutspende:** Man gibt freiwillig Blut ab, um anderen zu helfen."
+    ], "zusatz": [
+      "Ein Erwachsener hat etwa **5 bis 6 Liter** Blut.",
+      "Blut besteht aus flüssigem **Blutplasma** (etwas mehr als die Hälfte, vor allem Wasser) und aus **Blutzellen**.",
+      "**Rote Blutkörperchen** enthalten Hämoglobin und transportieren Sauerstoff.",
+      "**Blutplättchen** helfen, Wunden zu verschließen.",
+      "Blut transportiert auch Nährstoffe und Abfallstoffe und verteilt Wärme im Körper.",
+      "Blutzellen entstehen im **Knochenmark**. Rote Blutkörperchen leben etwa 120 Tage.",
+      "Die feinsten Blutgefäße heißen **Kapillaren**. Dort gehen Sauerstoff und Nährstoffe zu den Zellen."
+    ] },
+    { "id": "blutgruppen", "titel": "Die Blutgruppen", "fakten": [
+      "Die **Blutgruppe** ist ein Merkmal des Blutes.",
+      "Es gibt vier Blutgruppen: **A, B, AB und 0** (Null)."
+    ], "zusatz": [
+      "Auf den roten Blutkörperchen sitzen Merkmale, die **Antigene**. Gruppe A hat Merkmal A, Gruppe B hat Merkmal B, AB hat beide, 0 hat keines davon.",
+      "Im Blutplasma schwimmen **Antikörper** gegen die Merkmale, die man selbst nicht hat.",
+      "Bekommt man unpassendes Blut, **verklumpt** es. Das ist lebensgefährlich. Deshalb wird vor jeder Übertragung getestet.",
+      "Rote Blutkörperchen der Gruppe **0 negativ** vertragen im Notfall fast alle. Menschen mit **AB positiv** können rote Blutkörperchen aller Gruppen bekommen.",
+      "Der **Rhesusfaktor** ist ein weiteres Merkmal: Wer es hat, ist Rhesus-positiv (+), wer nicht, Rhesus-negativ (−).",
+      "Die Blutgruppe erbt man von den Eltern. Sie bleibt normalerweise das ganze Leben gleich.",
+      "In Deutschland sind A und 0 am häufigsten, AB ist am seltensten.",
+      "Entdeckt hat die Blutgruppen **Karl Landsteiner** um 1900."
     ] }
   ],
   "aufgaben": [
@@ -117,6 +144,7 @@
     { "id": "herz9", "k": "herz", "typ": "eingabe", "frage": "Wie heißt die größte Arterie des Körpers?", "loesung": ["Aorta"] },
     { "id": "herz10", "k": "herz", "typ": "reihe", "frage": "Welchen Weg nimmt das Blut? Beginne in der Hohlvene.", "schritte": ["Hohlvene", "rechter Vorhof und rechte Kammer", "Lunge", "linker Vorhof und linke Kammer", "Aorta"], "zusatz": true, "erkl": "Rechts geht es zur Lunge, links in den Körper." },
     { "id": "herz11", "k": "herz", "typ": "offen", "frage": "Beschreibe das Herz: Wo liegt es, wie ist es aufgebaut und was macht es?", "muster": ["Es liegt etwa in der Mitte der Brust.", "Es ist ein faustgroßer Hohlmuskel.", "Es hat zwei Vorhöfe, zwei Kammern und Klappen.", "Es pumpt Blut durch die Blutgefäße und versorgt so den Körper mit Sauerstoff."] },
+    { "id": "herz12", "k": "herz", "typ": "wf", "text": "Lachen ist gut für das Herz.", "richtig": true, "erkl": "Lachen baut Stress ab." },
 
     { "id": "lunge1", "k": "lunge", "typ": "bild", "bild": "lunge.svg", "teile": [["die Luftröhre", 180, 50], ["die Bronchien", 122, 148, 238, 148], ["der rechte Lungenflügel", 86, 244], ["der linke Lungenflügel", 274, 244]], "erkl": "Rechts und links gelten aus Sicht des Menschen, zu dem die Lunge gehört. Deshalb ist es im Bild vertauscht." },
     { "id": "lunge2", "k": "lunge", "typ": "mc", "frage": "Wo liegt die Lunge?", "antworten": ["im Brustkorb", "im Unterbauch", "im Kopf", "unter der Leber"] },
@@ -136,6 +164,7 @@
     { "id": "gehirn6", "k": "gehirn", "typ": "paare", "paare": [["Denken und Erinnern", "Informationen speichern und verarbeiten"], ["Bewegen", "Signale an die Muskeln schicken"], ["Fühlen", "Freude, Traurigkeit und Angst"], ["Wahrnehmen", "Sehen, Hören, Tasten, Riechen, Schmecken"]] },
     { "id": "gehirn7", "k": "gehirn", "typ": "luecke", "text": "Das Gehirn liegt im {Kopf} und ist die {Steuerzentrale} des Körpers. Damit wir uns bewegen, schickt es {Signale} an die {Muskeln}.", "extra": ["Brustkorb", "Nährstoffe"] },
     { "id": "gehirn8", "k": "gehirn", "typ": "offen", "frage": "Nenne die vier Aufgaben des Gehirns.", "muster": ["Denken und Erinnern", "Bewegen", "Fühlen", "Wahrnehmen"] },
+    { "id": "gehirn9", "k": "gehirn", "typ": "mc", "frage": "Wie schnell sind die schnellsten Signale des Gehirns ungefähr?", "antworten": ["430 km/h", "4 km/h", "43 km/h", "43 000 km/h"], "erkl": "Das ist schneller als ein ICE." },
 
     { "id": "leber1", "k": "leber", "typ": "bild", "bild": "leber.svg", "teile": [["die Vene", 176, 30], ["die Aorta", 214, 30], ["der rechte Leberlappen", 84, 126], ["der linke Leberlappen", 276, 98], ["die Gallenblase", 122, 206]], "erkl": "Blau steht für sauerstoffarmes Blut, Rot für sauerstoffreiches." },
     { "id": "leber2", "k": "leber", "typ": "mc", "frage": "Wo liegt die Leber?", "antworten": ["rechts im Oberbauch", "links im Unterbauch", "in der Mitte der Brust", "neben der Harnblase"] },
@@ -146,6 +175,8 @@
     { "id": "leber7", "k": "leber", "typ": "luecke", "text": "Die Leber {reinigt} das Blut. Sie stellt {Galle} her, die beim Verdauen von {Fetten} hilft. Nahrung wandelt sie in eine Art {Zucker} um.", "extra": ["Urin", "pumpt"] },
     { "id": "leber8", "k": "leber", "typ": "eingabe", "frage": "Wie heißt die Flüssigkeit, die die Leber herstellt?", "loesung": ["Galle", "Gallenflüssigkeit"] },
     { "id": "leber9", "k": "leber", "typ": "offen", "frage": "Nenne mindestens drei Aufgaben der Leber.", "muster": ["Sie reinigt das Blut von schädlichen Stoffen.", "Sie wandelt Nahrung in eine Art Zucker um, der Energie liefert.", "Sie stellt Galle her, die beim Verdauen von Fetten hilft."] },
+    { "id": "leber10", "k": "leber", "typ": "wf", "text": "Die Leber produziert Wärme.", "richtig": true },
+    { "id": "leber11", "k": "leber", "typ": "mc", "frage": "Welche Stoffe werden dank der Leber richtig im Körper genutzt?", "antworten": ["Vitamine und Mineralien", "Urin und Kot", "Keime und Bakterien", "Luft und Kohlenstoffdioxid"] },
 
     { "id": "magen1", "k": "magen", "typ": "bild", "bild": "magen.svg", "teile": [["die Speiseröhre", 152, 44], ["der Magen", 250, 150], ["der Zwölffingerdarm", 72, 246]] },
     { "id": "magen2", "k": "magen", "typ": "mc", "frage": "Womit wird die Nahrung im Magen vermischt?", "antworten": ["mit Magensäure und Verdauungssäften", "mit Blut und Sauerstoff", "mit Urin", "mit Primärharn"] },
@@ -155,6 +186,7 @@
     { "id": "magen6", "k": "magen", "typ": "eingabe", "frage": "Durch welche Röhre gelangt das Essen in den Magen?", "loesung": ["Speiseröhre"] },
     { "id": "magen7", "k": "magen", "typ": "luecke", "text": "Der Magen liegt im {oberen} Bereich des Bauches. Er {zerkleinert} und verarbeitet die Nahrung. Danach kommt sie in den {Darm}.", "extra": ["unteren", "Herzvorhof"] },
     { "id": "magen8", "k": "magen", "typ": "offen", "frage": "Was passiert mit dem Essen im Magen?", "muster": ["Es wird mit Magensäure und Verdauungssäften vermischt.", "Es wird in kleinere Teile zerlegt, damit der Körper Nährstoffe aufnehmen kann.", "Muskeln mischen den Brei und schieben ihn in den Darm."] },
+    { "id": "magen9", "k": "magen", "typ": "wf", "text": "Magensäure ist so schwach wie Wasser.", "richtig": false, "erkl": "Sie ist sehr stark und kann sogar manche Metalle angreifen." },
 
     { "id": "darm1", "k": "darm", "typ": "bild", "bild": "darm.svg", "teile": [["der Dickdarm", 180, 72], ["der Dünndarm", 180, 180], ["der Blinddarm", 68, 240], ["der Mastdarm", 190, 284]], "erkl": "Der Dickdarm liegt wie ein Rahmen um den Dünndarm." },
     { "id": "darm2", "k": "darm", "typ": "mc", "frage": "Was entzieht der Dickdarm der Nahrung?", "antworten": ["Wasser", "Energie", "Sauerstoff", "Galle"], "erkl": "Merke: Dünndarm = Nährstoffe, Dickdarm = Wasser." },
@@ -165,14 +197,17 @@
     { "id": "darm7", "k": "darm", "typ": "luecke", "text": "Im Dünndarm nimmt der Körper {Nährstoffe} auf. Er braucht sie für {Energie} und Gesundheit. Im Dickdarm wird {Wasser} entzogen. Der Rest wird als {Kot} ausgeschieden.", "extra": ["Sauerstoff", "Urin"], "erkl": "Achtung, das wird leicht verwechselt: Nährstoffe geben Energie, der Dickdarm entzieht Wasser." },
     { "id": "darm8", "k": "darm", "typ": "paare", "paare": [["Dünndarm", "nimmt Nährstoffe auf"], ["Dickdarm", "entzieht Wasser"], ["Magen", "mischt Nahrung mit Säure"], ["Speiseröhre", "bringt Essen in den Magen"], ["Leber", "stellt Galle her"]] },
     { "id": "darm9", "k": "darm", "typ": "offen", "frage": "Beschreibe die Aufgaben von Dünndarm und Dickdarm.", "muster": ["Im Dünndarm wird die Nahrung in kleine Teile zerlegt.", "Im Dünndarm werden Nährstoffe aufgenommen, die der Körper für Energie und Gesundheit braucht.", "Im Dickdarm wird Wasser entzogen.", "Was der Körper nicht braucht, wird als Kot ausgeschieden."] },
+    { "id": "darm10", "k": "darm", "typ": "wf", "text": "Im Darm leben Bakterien.", "richtig": true, "erkl": "Es sind viele Billionen. Die meisten schaden uns nicht." },
+    { "id": "darm11", "k": "darm", "typ": "luecke", "text": "Der Darm ist ein langer, {gewundener} Schlauch. Der {Dünndarm} ist etwa 3 bis 5 Meter lang, der {Dickdarm} etwa {1,5} Meter.", "extra": ["15", "gerader"] },
 
     { "id": "milz1", "k": "milz", "typ": "bild", "bild": "karte.svg", "frage": "Wo liegen die Organe?", "teile": [["das Gehirn", 180, 40], ["die Lunge", 146, 196], ["das Herz", 197, 202], ["die Leber", 148, 254], ["die Milz", 239, 256], ["der Magen", 204, 282], ["die Nieren", 127, 304], ["der Darm", 180, 366], ["die Harnblase", 180, 434]], "erkl": "Die Milz liegt neben dem Magen, die Leber auf der anderen Seite." },
     { "id": "milz2", "k": "milz", "typ": "mc", "frage": "Was ist eine Aufgabe der Milz?", "antworten": ["alte rote Blutkörperchen entfernen", "Urin speichern", "Blut pumpen", "Galle herstellen"] },
     { "id": "milz3", "k": "milz", "typ": "wf", "text": "Ohne Milz kann ein Mensch nicht leben.", "richtig": false, "erkl": "Doch, Menschen können ohne Milz leben. Leber und andere Organe übernehmen ihre Aufgaben." },
     { "id": "milz4", "k": "milz", "typ": "wf", "text": "Die Milz liegt in der Nähe des Magens.", "richtig": true },
     { "id": "milz5", "k": "milz", "typ": "eingabe", "frage": "Welches Organ entfernt alte rote Blutkörperchen und liegt neben dem Magen?", "loesung": ["Milz"] },
+    { "id": "milz6", "k": "milz", "typ": "bild", "bild": "milz.svg", "teile": [["die Milz",258,180],["die Vene",52,122],["die Arterie",52,196]], "erkl": "Rot steht für die Arterie, Blau für die Vene." },
 
-    { "id": "nieren1", "k": "nieren", "typ": "bild", "bild": "harnwege.svg", "teile": [["die rechte Niere", 62, 106], ["die linke Niere", 298, 106], ["die Harnleiter", 120, 200, 240, 200], ["die Harnblase", 180, 300], ["die Harnröhre", 180, 364]], "erkl": "Leiter oder Röhre? Die Harnleiter leiten zur Blase, die Harnröhre führt hinaus." },
+    { "id": "nieren1", "k": "nieren", "typ": "bild", "bild": "harnwege.svg", "teile": [["die Vene", 163, 40], ["die Arterie", 197, 40], ["die rechte Niere", 62, 106], ["die linke Niere", 298, 106], ["die Harnleiter", 120, 200, 240, 200], ["die Harnblase", 180, 300], ["die Harnröhre", 180, 364]], "erkl": "Leiter oder Röhre? Die Harnleiter leiten zur Blase, die Harnröhre führt hinaus." },
     { "id": "nieren2", "k": "nieren", "typ": "mc", "frage": "Wo liegen die Nieren?", "antworten": ["links und rechts neben der Wirbelsäule", "unter der Harnblase", "über dem Herzen", "im Brustkorb neben der Lunge"] },
     { "id": "nieren3", "k": "nieren", "typ": "mc", "frage": "Wie viel Blut filtern die Nieren ungefähr am Tag?", "antworten": ["1500 Liter", "15 Liter", "150 Liter", "15 000 Liter"], "erkl": "Das Blut fließt dabei viele Male durch die Nieren." },
     { "id": "nieren4", "k": "nieren", "typ": "eingabe", "frage": "Wie heißen die winzigen Filtereinheiten in der Niere?", "loesung": ["Nephrone", "Nephronen", "Nephron"] },
@@ -184,6 +219,10 @@
     { "id": "nieren10", "k": "nieren", "typ": "mc", "frage": "Welches Getränk ist für die Nieren am besten?", "antworten": ["Wasser", "Cola", "Limonade", "Energydrink"], "erkl": "Auch ungesüßter Tee ist gut." },
     { "id": "nieren11", "k": "nieren", "typ": "offen", "frage": "Erkläre, wie Urin entsteht.", "muster": ["Die Nephrone in den Nieren filtern das Blut.", "Zuerst entsteht Primärharn, der noch viele wichtige Stoffe enthält.", "Die wichtigen Stoffe gehen zurück ins Blut.", "Übrig bleibt der Endharn, also der Urin."] },
     { "id": "nieren12", "k": "nieren", "typ": "offen", "frage": "Warum ist regelmäßiges Trinken wichtig?", "muster": ["Die Nieren brauchen Flüssigkeit, um gut zu arbeiten.", "Sonst werden Abfallstoffe schlechter ausgeschieden.", "Trinken hilft, Keime auszuspülen."] },
+    { "id": "nieren13", "k": "nieren", "typ": "mc", "frage": "Was schützt Nieren und Blase?", "antworten": ["genug trinken, Bewegung und wenig Salz", "viel Salz und wenig trinken", "wenig Bewegung und viel Limonade", "möglichst selten zur Toilette gehen"] },
+    { "id": "nieren14", "k": "nieren", "typ": "mc", "frage": "Wobei entstehen im Körper Abfallstoffe?", "antworten": ["beim Verdauen und bei der Muskelarbeit", "nur beim Schlafen", "nur beim Trinken", "gar nicht"] },
+    { "id": "nieren15", "k": "nieren", "typ": "mc", "frage": "Wo sammelt sich der Endharn in der Niere?", "antworten": ["im Nierenbecken", "in der Harnröhre", "im Vorhof", "in der Gallenblase"] },
+    { "id": "nieren16", "k": "nieren", "typ": "offen", "frage": "Warum merkt man oft erst bei Problemen, wie wichtig Nieren und Blase sind?", "muster": ["Sie arbeiten die ganze Zeit, ohne dass wir es spüren.", "Erst wenn etwas nicht funktioniert, hat man Beschwerden, zum Beispiel Schmerzen oder Brennen beim Wasserlassen.", "Ohne sie würden sich Abfallstoffe im Körper ansammeln und uns krank machen."] },
 
     { "id": "blase1", "k": "blase", "typ": "mc", "frage": "Welche Aufgabe hat die Harnblase?", "antworten": ["Urin speichern", "Blut filtern", "Nahrung verdauen", "Urin herstellen"], "erkl": "Hergestellt wird der Urin in den Nieren." },
     { "id": "blase2", "k": "blase", "typ": "mc", "frage": "Wie viel Urin passt ungefähr in die Blase?", "antworten": ["300 bis 500 Milliliter", "30 bis 50 Milliliter", "3 bis 5 Liter", "1500 Liter"] },
@@ -197,12 +236,34 @@
     { "id": "blut1", "k": "blut", "typ": "paare", "paare": [["Hämoglobin", "roter Blutfarbstoff"], ["Puls", "spürbarer Herzschlag an einer Arterie"], ["Blutgefäße", "Röhren, durch die das Blut fließt"], ["Blut­gerinnung", "verschließt kleine Wunden"], ["Blutspende", "freiwillige Abgabe von Blut, um anderen zu helfen"]] },
     { "id": "blut2", "k": "blut", "typ": "paare", "paare": [["Arterien", "führen Blut vom Herzen weg"], ["Venen", "führen Blut zum Herzen hin"], ["Sauerstoff", "kommt von der Lunge zu den Körperzellen"], ["Kohlenstoff­dioxid", "kommt von den Körperzellen zur Lunge"], ["Blut­kreislauf", "Weg des Blutes durch Herz, Lunge und Körper"]] },
     { "id": "blut3", "k": "blut", "typ": "mc", "frage": "Wer wehrt Krankheitserreger ab?", "antworten": ["weiße Blutkörperchen", "rote Blutkörperchen", "Hämoglobin", "Kohlenstoffdioxid"] },
-    { "id": "blut4", "k": "blut", "typ": "mc", "frage": "Welche Blutgruppe gibt es nicht?", "antworten": ["C", "A", "AB", "0"], "erkl": "Es gibt A, B, AB und 0 (Null)." },
+    { "id": "blut4", "k": "blutgruppen", "typ": "mc", "frage": "Welche Blutgruppe gibt es nicht?", "antworten": ["C", "A", "AB", "0"], "erkl": "Es gibt A, B, AB und 0 (Null)." },
     { "id": "blut5", "k": "blut", "typ": "wf", "text": "Arterien führen das Blut vom Herzen weg.", "richtig": true, "erkl": "Eselsbrücke: **A** wie Arterie, **a** wie ab vom Herzen." },
     { "id": "blut6", "k": "blut", "typ": "wf", "text": "Kohlenstoffdioxid wird von der Lunge zu den Körperzellen gebracht.", "richtig": false, "erkl": "Umgekehrt: von den Körperzellen zur Lunge. Dort atmen wir es aus." },
     { "id": "blut7", "k": "blut", "typ": "wf", "text": "Den Puls spürt man an einer Vene.", "richtig": false, "erkl": "Man spürt ihn an einer Arterie." },
     { "id": "blut8", "k": "blut", "typ": "eingabe", "frage": "Wie heißt der rote Blutfarbstoff?", "loesung": ["Hämoglobin"] },
     { "id": "blut9", "k": "blut", "typ": "luecke", "text": "{Arterien} führen Blut vom Herzen weg, {Venen} führen es zurück. Die Blutgerinnung verschließt {Wunden}.", "extra": ["Bronchien", "Klappen"] },
-    { "id": "blut10", "k": "blut", "typ": "offen", "frage": "Was transportiert das Blut zwischen Lunge und Körperzellen?", "muster": ["Sauerstoff: von der Lunge zu den Körperzellen", "Kohlenstoffdioxid: von den Körperzellen zurück zur Lunge"] }
+    { "id": "blut10", "k": "blut", "typ": "offen", "frage": "Was transportiert das Blut zwischen Lunge und Körperzellen?", "muster": ["Sauerstoff: von der Lunge zu den Körperzellen", "Kohlenstoffdioxid: von den Körperzellen zurück zur Lunge"] },
+    { "id": "blut11", "k": "blut", "typ": "bild", "bild": "blutzellen.svg", "frage": "Was schwimmt im Blut?", "teile": [["rote Blutkörperchen",66,104,128,196],["weiße Blutkörperchen",218,98],["Blutplättchen", 249, 225],["Blutplasma",34,196]], "erkl": "Das Blutplasma ist die Flüssigkeit, in der die Blutzellen schwimmen.", "zusatz": true },
+    { "id": "blut12", "k": "blut", "typ": "mc", "frage": "Wie viel Blut hat ein Erwachsener ungefähr?", "antworten": ["5 bis 6 Liter", "1 Liter", "15 bis 20 Liter", "50 Liter"], "zusatz": true },
+    { "id": "blut13", "k": "blut", "typ": "paare", "paare": [["rote Blut­körperchen", "transportieren Sauerstoff"],["weiße Blut­körperchen", "wehren Krankheitserreger ab"],["Blut­plättchen", "helfen, Wunden zu verschließen"],["Blutplasma", "flüssiger Teil des Blutes"],["Knochenmark", "hier entstehen Blutzellen"]], "zusatz": true },
+    { "id": "blut14", "k": "blut", "typ": "eingabe", "frage": "Wie heißt der flüssige Teil des Blutes?", "loesung": ["Blutplasma", "Plasma"], "zusatz": true },
+    { "id": "blut15", "k": "blut", "typ": "wf", "text": "Das Blut transportiert nur Sauerstoff und sonst nichts.", "richtig": false, "erkl": "Es transportiert auch Kohlenstoffdioxid, Nährstoffe und Abfallstoffe und verteilt Wärme.", "zusatz": true },
+    { "id": "blut16", "k": "blut", "typ": "mc", "frage": "Warum ist Blut rot?", "antworten": ["Wegen des Hämoglobins in den roten Blutkörperchen", "Wegen der weißen Blutkörperchen", "Wegen der Galle", "Wegen des Wassers im Blutplasma"], "erkl": "Hämoglobin ist der rote Blutfarbstoff. An ihm hält sich der Sauerstoff fest." },
+    { "id": "blut17", "k": "blut", "typ": "mc", "frage": "Wie heißen die feinsten Blutgefäße?", "antworten": ["Kapillaren", "Bronchien", "Harnleiter", "Aorten"], "erkl": "Dort gehen Sauerstoff und Nährstoffe zu den Zellen.", "zusatz": true },
+    { "id": "blut18", "k": "blut", "typ": "reihe", "frage": "Du hast dich geschnitten. Was passiert nacheinander?", "schritte": ["Die Wunde blutet", "Blutplättchen sammeln sich an der Wunde", "Das Blut gerinnt", "Schorf schützt die Wunde, bis sie verheilt ist"], "zusatz": true },
+    { "id": "blut19", "k": "blut", "typ": "offen", "frage": "Nenne drei Aufgaben des Blutes.", "muster": ["Es transportiert Stoffe, zum Beispiel Sauerstoff und Kohlenstoffdioxid.", "Es wehrt mit den weißen Blutkörperchen Krankheitserreger ab.", "Es verschließt durch die Blutgerinnung kleine Wunden."] },
+    { "id": "blut20", "k": "blut", "typ": "offen", "frage": "Erkläre den Unterschied zwischen Arterien und Venen.", "muster": ["Arterien führen das Blut vom Herzen weg.", "Venen führen das Blut zum Herzen hin."] },
+    { "id": "bgr1", "k": "blutgruppen", "typ": "bild", "bild": "blutgruppen.svg", "frage": "Blaues Dreieck = Merkmal A, gelber Kreis = Merkmal B", "teile": [["Blutgruppe A",92,85],["Blutgruppe B",268,85],["Blutgruppe AB",92,255],["Blutgruppe 0",268,255]], "erkl": "AB trägt beide Merkmale, 0 trägt keines davon.", "zusatz": true },
+    { "id": "bgr2", "k": "blutgruppen", "typ": "wf", "text": "Es gibt die vier Blutgruppen A, B, AB und 0.", "richtig": true },
+    { "id": "bgr3", "k": "blutgruppen", "typ": "paare", "paare": [["Gruppe A", "hat nur Merkmal A"],["Gruppe B", "hat nur Merkmal B"],["Gruppe AB", "hat beide Merkmale"],["Gruppe 0", "hat weder A noch B"]], "zusatz": true },
+    { "id": "bgr4", "k": "blutgruppen", "typ": "mc", "frage": "Was passiert, wenn jemand unpassendes Blut bekommt?", "antworten": ["Das Blut verklumpt, das ist lebensgefährlich", "Die eigene Blutgruppe ändert sich", "Das Blut wird blau", "Gar nichts"], "erkl": "Deshalb wird vor jeder Übertragung getestet, ob das Blut passt.", "zusatz": true },
+    { "id": "bgr5", "k": "blutgruppen", "typ": "mc", "frage": "Wessen rote Blutkörperchen vertragen im Notfall fast alle?", "antworten": ["0 negativ", "AB positiv", "A positiv", "B positiv"], "erkl": "Sie tragen weder Merkmal A noch B noch den Rhesusfaktor. Es gibt also nichts, was der fremde Körper angreifen könnte.", "zusatz": true },
+    { "id": "bgr6", "k": "blutgruppen", "typ": "wf", "text": "Die Blutgruppe erbt man von den Eltern.", "richtig": true, "zusatz": true },
+    { "id": "bgr7", "k": "blutgruppen", "typ": "wf", "text": "Die Blutgruppe ändert sich jedes Jahr.", "richtig": false, "erkl": "Sie bleibt normalerweise das ganze Leben gleich.", "zusatz": true },
+    { "id": "bgr8", "k": "blutgruppen", "typ": "mc", "frage": "Welche Blutgruppe ist in Deutschland am seltensten?", "antworten": ["AB", "A", "0", "B"], "erkl": "Am häufigsten sind A und 0.", "zusatz": true },
+    { "id": "bgr9", "k": "blutgruppen", "typ": "luecke", "text": "Auf den {roten} Blutkörperchen sitzen Merkmale, die {Antigene}. Im Blutplasma schwimmen {Antikörper}. Passt gespendetes Blut nicht, {verklumpt} es.", "extra": ["weißen", "verdampft"], "zusatz": true },
+    { "id": "bgr10", "k": "blutgruppen", "typ": "mc", "frage": "Was bedeutet das Plus bei „A+“?", "antworten": ["Rhesus-positiv", "besonders viel Blut", "sehr gesundes Blut", "Gruppe A und B zusammen"], "erkl": "Der Rhesusfaktor ist ein weiteres Merkmal auf den roten Blutkörperchen.", "zusatz": true },
+    { "id": "bgr11", "k": "blutgruppen", "typ": "wf", "text": "Auf roten Blutkörperchen der Gruppe 0 sitzen die Merkmale A und B.", "richtig": false, "erkl": "Gruppe 0 hat keines der beiden Merkmale. Beide hat Gruppe AB.", "zusatz": true },
+    { "id": "bgr12", "k": "blutgruppen", "typ": "offen", "frage": "Warum muss man vor einer Blutübertragung die Blutgruppe kennen?", "muster": ["Nicht jedes Blut passt zu jedem Menschen.", "Unpassendes Blut verklumpt im Körper.", "Das ist lebensgefährlich."], "zusatz": true }
   ]
 }
