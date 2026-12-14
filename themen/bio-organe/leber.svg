@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300">
+<g stroke="#5b2430" stroke-width="3"><path fill="#5c82d6" d="M164 14H188V286H164Z"/><path fill="#e8505a" d="M202 14H226V286H202Z"/></g>
+<path fill="#a44d33" stroke="#5b2430" stroke-width="3" stroke-linejoin="round" d="M24 152C26 74 92 48 206 62C270 58 340 84 338 108C332 136 282 128 248 148C220 162 214 150 196 152C160 152 132 178 110 204C88 236 60 250 44 236C28 218 24 190 24 152Z"/>
+<path fill="#86391f" d="M44 234C60 247 86 234 108 203C130 176 158 151 196 151C214 149 220 160 247 147C281 128 331 135 337 108C318 124 280 116 244 130C214 140 206 134 188 136C150 140 124 164 102 190C82 216 58 232 44 234Z"/>
+<path fill="none" stroke="#5b2430" stroke-width="3" d="M206 62C196 82 214 96 202 112C194 126 204 138 198 152"/>
+<path fill="none" stroke="#c9826a" stroke-width="6" stroke-linecap="round" d="M50 130C56 100 84 82 118 76"/>
+<path fill="none" stroke="#5b2430" stroke-width="13" stroke-linecap="round" d="M150 192C172 184 180 198 184 226"/>
+<path fill="none" stroke="#7fb550" stroke-width="8" stroke-linecap="round" d="M150 192C172 184 180 198 184 226"/>
+<path fill="#7fb550" stroke="#5b2430" stroke-width="3" d="M98 214C96 190 128 172 150 184C162 192 152 204 140 214C124 230 100 234 98 214Z"/>
+</svg>

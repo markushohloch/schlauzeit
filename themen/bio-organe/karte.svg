@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480">
+<style>
+.o{--c:#c33;fill:color-mix(in srgb,var(--c) calc(22% + .78*var(--p,100%)),#f3cdb5);stroke:#5b2430;stroke-width:1.6;stroke-linejoin:round}
+.s{fill:none;stroke:color-mix(in srgb,var(--c) calc(22% + .78*var(--p,100%)),#f3cdb5);stroke-linecap:round;stroke-linejoin:round}
+</style>
+<g>
+<path fill="#e0a98a" d="M118 152C96 158 90 190 88 230L82 340C82 356 102 356 104 342L118 240ZM242 152C264 158 270 190 272 230L278 340C278 356 258 356 256 342L242 240Z"/>
+<path fill="#f6c9ad" d="M162 96H198V124C206 140 240 138 250 158C258 190 244 250 244 300C246 340 254 380 254 480H188L180 462L172 480H106C106 380 114 340 116 300C116 250 102 190 110 158C120 138 154 140 162 124Z"/>
+<path fill="#e7b093" d="M162 108C174 118 186 118 198 108V122C186 130 174 130 162 122Z"/>
+<ellipse cx="180" cy="62" rx="42" ry="50" fill="#f6c9ad"/>
+<path fill="#e7b093" d="M136 60a7 10 0 0 0 4 18zM224 60a7 10 0 0 1-4 18z"/>
+<path fill="none" stroke="#5b2430" stroke-width="3" stroke-linecap="round" d="M163 76v3M197 76v3M170 92q10 8 20 0"/>
+</g>
+<g data-k="gehirn"><path class="labels faden" d="M214 40H282"/>
+<path class="o" style="--c:#ec7f9d" d="M147 54C138 40 150 24 164 24C172 12 190 12 198 24C212 24 222 40 213 54C206 64 190 60 180 62C170 60 154 64 147 54Z"/>
+<path fill="none" stroke="#5b2430" stroke-width="1.4" stroke-linecap="round" d="M180 18V60M156 38q8-6 12 2t-8 10M204 38q-8-6-12 2t8 10"/>
+<g class="labels"><rect x="276" y="16" width="84" height="48" fill="transparent"/><text x="354" y="38" text-anchor="end">Gehirn</text><text class="pz" x="354" y="55" text-anchor="end"></text></g></g>
+<g data-k="lunge"><path class="labels faden" d="M130 190H62"/>
+<path class="s" style="--c:#8fb0c4;stroke-width:8" d="M180 118V156M180 156L166 172M180 156L194 172"/>
+<path class="o" style="--c:#f08f93" d="M170 162C150 146 128 178 124 224C124 236 162 236 170 224Z"/>
+<path class="o" style="--c:#f08f93" d="M190 162C210 146 232 178 236 224C236 236 206 236 200 226L190 200Z"/>
+<g class="labels"><rect x="0" y="166" width="84" height="48" fill="transparent"/><text x="6" y="188">Lunge</text><text class="pz" x="6" y="205"></text></g></g>
+<g data-k="herz"><path class="labels faden" d="M196 200L290 168"/>
+<path class="o" style="--c:#cf2f3b" d="M184 190C174 176 192 168 197 180C206 170 220 182 212 200C207 214 198 222 192 226C184 216 176 204 184 190Z"/>
+<g class="labels"><rect x="276" y="144" width="84" height="48" fill="transparent"/><text x="354" y="168" text-anchor="end">Herz</text><text class="pz" x="354" y="185" text-anchor="end"></text></g></g>
+<g data-k="nieren"><path class="labels faden" d="M128 306L66 326"/>
+<path class="o" style="--c:#8f2f45" d="M128 282C116 284 114 320 128 324C138 324 138 312 133 304C138 296 138 284 128 282Z"/>
+<path class="o" style="--c:#8f2f45" d="M232 278C244 280 246 316 232 320C222 320 222 308 227 300C222 292 222 280 232 278Z"/>
+<g class="labels"><rect x="0" y="304" width="84" height="48" fill="transparent"/><text x="6" y="328">Nieren</text><text class="pz" x="6" y="345"></text></g></g>
+<g data-k="milz"><path class="labels faden" d="M238 256L290 236"/>
+<path class="o" style="--c:#7d4bb0" d="M232 240C246 242 248 270 236 276C228 274 226 246 232 240Z"/>
+<g class="labels"><rect x="276" y="214" width="84" height="48" fill="transparent"/><text x="354" y="238" text-anchor="end">Milz</text><text class="pz" x="354" y="255" text-anchor="end"></text></g></g>
+<g data-k="magen"><path class="labels faden" d="M214 284L284 306"/>
+<path class="o" style="--c:#f2a33a" d="M188 238H196C198 250 208 242 220 250C232 262 226 292 206 298C192 302 184 296 176 296V287C190 288 196 270 188 238Z"/>
+<g class="labels"><rect x="276" y="284" width="84" height="48" fill="transparent"/><text x="354" y="308" text-anchor="end">Magen</text><text class="pz" x="354" y="325" text-anchor="end"></text></g></g>
+<g data-k="leber"><path class="labels faden" d="M136 258H62"/>
+<path class="o" style="--c:#95432c" d="M123 242C140 232 184 234 206 244C196 260 170 264 154 276C136 286 120 272 123 242Z"/>
+<g class="labels"><rect x="0" y="236" width="84" height="48" fill="transparent"/><text x="6" y="258">Leber</text><text class="pz" x="6" y="275"></text></g></g>
+<g data-k="darm"><path class="labels faden" d="M134 378L62 396"/>
+<path class="s" style="--c:#f2a6a0;stroke-width:9" d="M152 346H206Q214 346 212 354T200 360H158Q150 362 152 369T162 376H202Q210 378 206 386T194 392H168"/>
+<path fill="none" stroke="#5b2430" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" d="M134 392V330H226V384Q226 400 204 402Q182 404 180 416"/>
+<path class="s" style="--c:#d9655f;stroke-width:16" d="M134 392V330H226V384Q226 400 204 402Q182 404 180 416"/>
+<path fill="none" stroke="#5b2430" stroke-width="1.3" d="M126 372h16M126 350h16M158 322v16M182 322v16M206 322v16M218 350h16M218 372h16"/>
+<g class="labels"><rect x="0" y="374" width="84" height="48" fill="transparent"/><text x="6" y="398">Darm</text><text class="pz" x="6" y="415"></text></g></g>
+<g data-k="blase"><path class="labels faden" d="M194 440L268 426"/>
+<path class="o" style="--c:#f4d03c" d="M161 432C160 418 200 418 199 432C198 446 188 450 184 454V464H176V454C172 450 162 446 161 432Z"/>
+<g class="labels"><rect x="262" y="402" width="98" height="48" fill="transparent"/><text x="354" y="428" text-anchor="end">Harnblase</text><text class="pz" x="354" y="445" text-anchor="end"></text></g></g>
+<g data-k="blut" class="labels"><rect x="0" y="16" width="112" height="76" fill="transparent"/>
+<path class="o" style="--c:#d81f33" d="M26 18C36 36 44 44 44 56A18 18 0 0 1 8 56C8 44 16 36 26 18Z"/>
+<path fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8" d="M15 56a11 11 0 0 0 7 10"/>
+<text x="52" y="52">Blut</text><text class="pz" x="52" y="69"></text></g>
+</svg>

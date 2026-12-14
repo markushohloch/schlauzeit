@@ -1,0 +1,31 @@
+# Schlauzeit
+
+Lern-App für das Handy. Statische Webseite ohne Build-Schritt und ohne Server. Profile und Lernstand liegen nur im Browser des Geräts.
+
+## Testen
+
+`python -m http.server 8080` in diesem Ordner starten, dann http://localhost:8080 öffnen.
+
+## Neues Thema anlegen
+
+1. Ordner `themen/<id>/` mit einer `thema.json` anlegen (Vorlage: `themen/bio-organe/thema.json`).
+2. Das Thema in `themen/index.json` eintragen. `stufe` ist die Klasse, für die es zuerst angezeigt wird.
+3. `node pruefen.mjs` ausführen.
+
+`id` einer Aufgabe nach der Veröffentlichung nicht mehr ändern, daran hängt der Lernstand.
+
+| Typ | Angaben |
+|---|---|
+| `wf` | `text`, `richtig` (true/false) |
+| `mc` | `frage`, `antworten` (die erste ist richtig, die App mischt) |
+| `eingabe` | `frage`, `loesung` (Liste); ein Tippfehler zählt als „fast“, mit `"genau": true` nicht |
+| `luecke` | `text` mit `{Lösung}`, `extra` (falsche Wörter) |
+| `paare` | `paare`: Liste aus `[links, rechts]` |
+| `reihe` | `frage`, `schritte` in richtiger Reihenfolge |
+| `bild` | `bild` (SVG), `teile`: `[Name, x, y]` oder `[Name, x, y, x2, y2]` |
+| `offen` | `frage`, `muster` (Stichpunkte zum Selbstvergleich) |
+
+Überall möglich: `erkl` (Erklärung nach der Antwort), `zusatz: true` (steht nicht auf den Arbeitsblättern).
+Optional je Thema: `karte` (SVG mit `<g data-k="kapitel">` als Navigation), `loesungswoerter`.
+
+Der Ordner ist öffentlich, sobald er veröffentlicht ist: keine Scans, Namen oder abgeschriebenen Arbeitsblatt-Texte ablegen.

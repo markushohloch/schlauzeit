@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 310">
+<path fill="#f3a0b4" stroke="#5b2430" stroke-width="3" stroke-linejoin="round" d="M34 144C18 100 52 50 100 42C140 8 226 12 258 42C304 50 336 100 326 146C332 178 318 200 296 204L190 206C150 224 110 216 100 190C68 196 36 176 34 144Z"/>
+<g fill="none" stroke="#c4607c" stroke-width="5" stroke-linecap="round"><path d="M56 128q18-16 30 0t28-8M72 84q16 14 30-2t26 4M118 52q6 20 24 14t22 8M176 34q-8 18 10 24t14 20M222 42q-12 14 6 24t24 2M268 74q-18 8-8 24t26 10M296 124q-18-4-22 12t-22 10M304 164q-16 0-20 12M62 162q14-12 26 0"/></g>
+<path fill="#c9a4e0" stroke="#5b2430" stroke-width="3" d="M124 146C122 108 184 96 214 116C238 134 226 166 200 176C180 182 172 170 160 178C142 186 126 170 124 146Z"/>
+<path fill="#f0b86a" stroke="#5b2430" stroke-width="3" d="M176 182C192 170 212 176 218 196C220 222 216 244 220 296H196C194 252 168 222 176 182Z"/>
+<path fill="#7cc4b4" stroke="#5b2430" stroke-width="3" d="M216 196C224 176 268 170 292 190C310 212 294 246 258 246C230 246 212 226 216 196Z"/>
+<path fill="none" stroke="#357a6b" stroke-width="3" stroke-linecap="round" d="M228 200q32-16 62 2M226 212q34-12 70 2M230 224q30-8 60 2M242 236q16-4 34 0"/>
+</svg>

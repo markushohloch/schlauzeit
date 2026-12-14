@@ -1,0 +1,208 @@
+{
+  "id": "bio-organe",
+  "titel": "Organe und Blut",
+  "karte": "karte.svg",
+  "loesungswoerter": ["HARNBLASE", "KREISLAUF", "BLUTGRUPPE", "HOHLMUSKEL", "NEPHRONE", "LEBERLAPPEN"],
+  "kapitel": [
+    { "id": "herz", "titel": "Das Herz", "fakten": [
+      "**Lage:** etwa in der Mitte der Brust",
+      "**Aussehen:** ein faustgroßer **Hohlmuskel**",
+      "**Aufgabe:** pumpt das Blut durch die Blutgefäße, so bekommt der ganze Körper Sauerstoff",
+      "Es schlägt 60- bis 100-mal pro Minute.",
+      "**Aufbau:** zwei **Vorhöfe** und zwei **Kammern**",
+      "Die **Herzklappen** sorgen dafür, dass das Blut nur in eine Richtung fließt.",
+      "Die **Aorta** ist eine Arterie. Sie bringt sauerstoffreiches Blut in den Körper.",
+      "Die **Hohlvene** ist eine Vene. Sie bringt sauerstoffarmes Blut zurück zum Herzen."
+    ], "zusatz": ["Die rechte Herzhälfte pumpt Blut zur Lunge, die linke in den Körper."] },
+    { "id": "lunge", "titel": "Die Lunge", "fakten": [
+      "**Lage:** im Brustkorb",
+      "**Aufgabe:** Atmen",
+      "**Aufbau:** rechter und linker **Lungenflügel**",
+      "Durch die **Luftröhre** kommt die Luft herein. Die **Bronchien** verteilen sie in der Lunge."
+    ], "zusatz": [
+      "In winzigen **Lungenbläschen** geht Sauerstoff ins Blut, Kohlenstoffdioxid geht aus dem Blut in die Atemluft. Das heißt **Gasaustausch**.",
+      "Die Lunge hat selbst keine Muskeln zum Atmen. Das übernehmen das **Zwerchfell** und die Muskeln zwischen den Rippen. Singen trainiert diese Atemmuskeln."
+    ] },
+    { "id": "gehirn", "titel": "Das Gehirn", "fakten": [
+      "**Lage:** im Kopf",
+      "**Aussehen:** gefurcht, ähnlich wie eine Walnuss",
+      "Es ist die **Steuerzentrale** des Körpers.",
+      "**Vier Teile:** Großhirn, Zwischenhirn, Kleinhirn und Hirnstamm",
+      "**Vier Aufgaben:** Denken und Erinnern, Bewegen, Fühlen, Wahrnehmen",
+      "Beim Bewegen schickt es Signale an die Muskeln.",
+      "Beim Wahrnehmen verarbeitet es, was wir sehen, hören, tasten, riechen und schmecken."
+    ] },
+    { "id": "leber", "titel": "Die Leber", "fakten": [
+      "**Lage:** rechts im Oberbauch, unterhalb der Rippen",
+      "**Aussehen:** groß und braun wie ein Schwamm, zwei große **Lappen**",
+      "Sie **reinigt das Blut** von schädlichen Stoffen.",
+      "Sie wandelt Nahrung in eine Art Zucker um, den der Körper als **Energie** nutzt.",
+      "Sie stellt **Galle** her. Galle hilft, **Fette** zu verdauen.",
+      "Sie sorgt dafür, dass Vitamine und Mineralien richtig genutzt werden.",
+      "Sie produziert Wärme."
+    ], "zusatz": ["Gespeichert wird die Galle in der **Gallenblase**."] },
+    { "id": "magen", "titel": "Der Magen", "fakten": [
+      "**Lage:** im oberen Bereich des Bauches",
+      "**Aussehen:** etwa faustgroß, gebogen wie eine Banane",
+      "Er gehört zum **Verdauungssystem**.",
+      "**Aufgabe:** Nahrung zerkleinern und verarbeiten",
+      "Das Essen kommt durch die **Speiseröhre** in den Magen.",
+      "Dort wird es mit **Magensäure** und **Verdauungssäften** vermischt.",
+      "Starke Muskeln mischen den Brei und schieben ihn weiter in den Darm.",
+      "Der erste Teil des Darms nach dem Magen heißt **Zwölffingerdarm**."
+    ] },
+    { "id": "darm", "titel": "Der Darm", "fakten": [
+      "**Lage:** im Bauch",
+      "**Aussehen:** ein langer, gewundener Schlauch",
+      "**Zwei Hauptteile:** Dünndarm und Dickdarm",
+      "Der **Dünndarm** kommt zuerst. Er ist länger: etwa 3 bis 5 Meter.",
+      "Im Dünndarm wird die Nahrung zerlegt, und der Körper nimmt **Nährstoffe** auf. Er braucht sie für **Energie** und Gesundheit.",
+      "Der **Dickdarm** ist kürzer, aber dicker: etwa 1,5 Meter.",
+      "Im Dickdarm wird der Nahrung **Wasser** entzogen. Was übrig bleibt, wird als Kot ausgeschieden.",
+      "**Blinddarm** und **Mastdarm** gehören zum Dickdarm.",
+      "Im Darm leben viele Billionen Bakterien."
+    ] },
+    { "id": "milz", "titel": "Die Milz", "fakten": [
+      "**Lage:** in der Nähe des Magens",
+      "**Aufgabe:** entfernt **alte rote Blutkörperchen** aus dem Blut",
+      "Menschen können auch ohne Milz leben."
+    ], "zusatz": [
+      "Sie liegt links im Oberbauch und ist etwa faustgroß.",
+      "Sie hilft bei der Abwehr von Krankheitserregern."
+    ] },
+    { "id": "nieren", "titel": "Die Nieren", "fakten": [
+      "**Lage:** im oberen Bauchraum, links und rechts neben der **Wirbelsäule**",
+      "**Aussehen:** zwei ovale Organe, jedes etwa faustgroß",
+      "**Aufgabe:** Sie reinigen das Blut, rund **1500 Liter** am Tag.",
+      "Sie trennen nützliche Stoffe (Wasser, Mineralstoffe) von Abfallstoffen (z. B. Harnstoff).",
+      "In jeder Niere filtern etwa eine Million winzige **Nephrone** das Blut.",
+      "Zuerst entsteht **Primärharn**. Daraus holt sich der Körper wichtige Stoffe zurück.",
+      "Übrig bleibt **Endharn**, also Urin. Er sammelt sich im **Nierenbecken** und fließt durch die **Harnleiter** zur Blase.",
+      "Wer zu wenig trinkt, belastet die Nieren. Gut sind Wasser und ungesüßter Tee.",
+      "Man kann mit nur einer Niere leben.",
+      "**Krankheiten:** Nierensteine sind harte Ablagerungen, die stark schmerzen können."
+    ] },
+    { "id": "blase", "titel": "Die Harnblase", "fakten": [
+      "**Lage:** im unteren Bauchraum",
+      "**Aussehen:** ein dehnbarer Muskelsack",
+      "**Aufgabe:** Sie speichert den Urin, je nach Alter und Größe **300 bis 500 Milliliter**.",
+      "Durch die zwei **Harnleiter** kommt der Urin von den Nieren.",
+      "Ist die Blase voll, schickt sie ein **Signal ans Gehirn**.",
+      "Beim Wasserlassen öffnet sich der **Schließmuskel**, und der Urin fließt durch die **Harnröhre** hinaus.",
+      "**Krankheit:** Eine Blasenentzündung merkt man am Brennen beim Wasserlassen und häufigem Harndrang."
+    ] },
+    { "id": "blut", "titel": "Das Blut", "fakten": [
+      "**Hämoglobin:** der rote Blutfarbstoff",
+      "**Sauerstoff** bringt das Blut von der Lunge zu den Körperzellen.",
+      "**Kohlenstoffdioxid** bringt es von den Körperzellen zur Lunge.",
+      "**Weiße Blutkörperchen** wehren Krankheitserreger ab.",
+      "Die **Blutgerinnung** verschließt kleine Wunden.",
+      "**Blutgefäße** sind Röhren, durch die das Blut fließt.",
+      "**Arterien** führen Blut vom Herzen weg, **Venen** zum Herzen hin.",
+      "**Blutkreislauf:** der Weg des Blutes durch Herz, Lunge und Körper",
+      "**Puls:** der Herzschlag, den man an einer Arterie spürt",
+      "**Blutgruppen:** A, B, AB und 0",
+      "**Blutspende:** Man gibt freiwillig Blut ab, um anderen zu helfen."
+    ] }
+  ],
+  "aufgaben": [
+    { "id": "herz1", "k": "herz", "typ": "bild", "bild": "herz.svg", "teile": [["die Hohlvene", 112, 50], ["die Aorta", 222, 34], ["die Vorhöfe", 122, 136, 248, 134], ["die Herzklappen", 128, 184, 242, 184], ["die Herzkammern", 140, 230, 238, 230]], "erkl": "Oben liegen die Vorhöfe, unten die Kammern, dazwischen die Klappen." },
+    { "id": "herz2", "k": "herz", "typ": "mc", "frage": "Was für ein Organ ist das Herz?", "antworten": ["ein Hohlmuskel", "ein Knochen", "eine Drüse", "ein Blutgefäß"], "erkl": "Das Herz ist ein Muskel, der innen hohl ist. Dort sammelt sich das Blut, bevor es weitergepumpt wird." },
+    { "id": "herz3", "k": "herz", "typ": "mc", "frage": "Wozu braucht das Herz Klappen?", "antworten": ["Damit das Blut nur in eine Richtung fließt", "Damit das Blut warm bleibt", "Damit Luft ins Herz kommt", "Damit das Blut rot wird"], "erkl": "Die Klappen öffnen und schließen sich wie Türen, die nur in eine Richtung aufgehen." },
+    { "id": "herz4", "k": "herz", "typ": "wf", "text": "Die Aorta bringt sauerstoffreiches Blut vom Herzen in den Körper.", "richtig": true, "erkl": "Die Aorta ist die größte Arterie." },
+    { "id": "herz5", "k": "herz", "typ": "wf", "text": "Das Herz besteht aus drei Kammern und einem Vorhof.", "richtig": false, "erkl": "Es sind zwei Kammern und zwei Vorhöfe." },
+    { "id": "herz6", "k": "herz", "typ": "wf", "text": "Die Hohlvene führt Blut vom Herzen weg.", "richtig": false, "erkl": "Venen führen zum Herzen hin. Die Hohlvene bringt sauerstoffarmes Blut zurück." },
+    { "id": "herz7", "k": "herz", "typ": "luecke", "text": "Das Herz ist etwa so groß wie eine {Faust}. Oben liegen zwei {Vorhöfe}, darunter zwei {Kammern}. Seine Aufgabe ist es, {Blut} durch den Körper zu pumpen.", "extra": ["Klappen", "Luft"] },
+    { "id": "herz8", "k": "herz", "typ": "mc", "frage": "Wie oft schlägt das Herz ungefähr pro Minute?", "antworten": ["60- bis 100-mal", "10- bis 20-mal", "200- bis 300-mal", "etwa 1000-mal"] },
+    { "id": "herz9", "k": "herz", "typ": "eingabe", "frage": "Wie heißt die größte Arterie des Körpers?", "loesung": ["Aorta"] },
+    { "id": "herz10", "k": "herz", "typ": "reihe", "frage": "Welchen Weg nimmt das Blut? Beginne in der Hohlvene.", "schritte": ["Hohlvene", "rechter Vorhof und rechte Kammer", "Lunge", "linker Vorhof und linke Kammer", "Aorta"], "zusatz": true, "erkl": "Rechts geht es zur Lunge, links in den Körper." },
+    { "id": "herz11", "k": "herz", "typ": "offen", "frage": "Beschreibe das Herz: Wo liegt es, wie ist es aufgebaut und was macht es?", "muster": ["Es liegt etwa in der Mitte der Brust.", "Es ist ein faustgroßer Hohlmuskel.", "Es hat zwei Vorhöfe, zwei Kammern und Klappen.", "Es pumpt Blut durch die Blutgefäße und versorgt so den Körper mit Sauerstoff."] },
+
+    { "id": "lunge1", "k": "lunge", "typ": "bild", "bild": "lunge.svg", "teile": [["die Luftröhre", 180, 50], ["die Bronchien", 122, 148, 238, 148], ["der rechte Lungenflügel", 86, 244], ["der linke Lungenflügel", 274, 244]], "erkl": "Rechts und links gelten aus Sicht des Menschen, zu dem die Lunge gehört. Deshalb ist es im Bild vertauscht." },
+    { "id": "lunge2", "k": "lunge", "typ": "mc", "frage": "Wo liegt die Lunge?", "antworten": ["im Brustkorb", "im Unterbauch", "im Kopf", "unter der Leber"] },
+    { "id": "lunge3", "k": "lunge", "typ": "mc", "frage": "Wie heißen die Äste, die die Luft in der Lunge verteilen?", "antworten": ["Bronchien", "Nephrone", "Arterien", "Harnleiter"] },
+    { "id": "lunge4", "k": "lunge", "typ": "wf", "text": "Die Lunge besteht aus zwei Lungenflügeln.", "richtig": true },
+    { "id": "lunge5", "k": "lunge", "typ": "wf", "text": "Die Luft gelangt durch die Speiseröhre in die Lunge.", "richtig": false, "erkl": "Luft nimmt die Luftröhre. Die Speiseröhre führt in den Magen." },
+    { "id": "lunge6", "k": "lunge", "typ": "reihe", "frage": "Du atmest ein. Welchen Weg nimmt der Sauerstoff?", "schritte": ["Luftröhre", "Bronchien", "Lungenbläschen", "Blut"], "zusatz": true, "erkl": "In den Lungenbläschen geht der Sauerstoff ins Blut über." },
+    { "id": "lunge7", "k": "lunge", "typ": "mc", "frage": "Was passiert beim Gasaustausch in der Lunge?", "antworten": ["Sauerstoff geht ins Blut, Kohlenstoffdioxid geht hinaus", "Kohlenstoffdioxid geht ins Blut, Sauerstoff geht hinaus", "Wasser wird aus dem Blut gefiltert", "Nährstoffe gehen ins Blut"], "zusatz": true },
+    { "id": "lunge8", "k": "lunge", "typ": "eingabe", "frage": "Durch welche Röhre kommt die Luft vom Hals zur Lunge?", "loesung": ["Luftröhre"] },
+    { "id": "lunge9", "k": "lunge", "typ": "offen", "frage": "Erkläre, wozu wir die Lunge brauchen.", "muster": ["Mit der Lunge atmen wir.", "Beim Einatmen kommt Sauerstoff durch Luftröhre und Bronchien in die Lunge und von dort ins Blut.", "Beim Ausatmen geben wir Kohlenstoffdioxid ab."] },
+
+    { "id": "gehirn1", "k": "gehirn", "typ": "bild", "bild": "gehirn.svg", "teile": [["das Großhirn", 100, 100], ["das Zwischenhirn", 168, 142], ["das Kleinhirn", 264, 218], ["der Hirnstamm", 206, 262]], "erkl": "Das Großhirn ist der größte Teil. Der Hirnstamm verbindet das Gehirn mit dem Rückenmark." },
+    { "id": "gehirn2", "k": "gehirn", "typ": "mc", "frage": "Wie nennt man das Gehirn auch?", "antworten": ["Steuerzentrale des Körpers", "Filter des Körpers", "Pumpe des Körpers", "Speicher des Körpers"] },
+    { "id": "gehirn3", "k": "gehirn", "typ": "mc", "frage": "Welcher dieser Teile gehört nicht zum Gehirn?", "antworten": ["Nierenbecken", "Zwischenhirn", "Hirnstamm", "Kleinhirn"] },
+    { "id": "gehirn4", "k": "gehirn", "typ": "wf", "text": "Das Gehirn schickt Signale an die Muskeln, damit wir uns bewegen.", "richtig": true },
+    { "id": "gehirn5", "k": "gehirn", "typ": "wf", "text": "Gefühle wie Freude oder Angst haben mit dem Gehirn nichts zu tun.", "richtig": false, "erkl": "Fühlen ist eine der vier Aufgaben des Gehirns." },
+    { "id": "gehirn6", "k": "gehirn", "typ": "paare", "paare": [["Denken und Erinnern", "Informationen speichern und verarbeiten"], ["Bewegen", "Signale an die Muskeln schicken"], ["Fühlen", "Freude, Traurigkeit und Angst"], ["Wahrnehmen", "Sehen, Hören, Tasten, Riechen, Schmecken"]] },
+    { "id": "gehirn7", "k": "gehirn", "typ": "luecke", "text": "Das Gehirn liegt im {Kopf} und ist die {Steuerzentrale} des Körpers. Damit wir uns bewegen, schickt es {Signale} an die {Muskeln}.", "extra": ["Brustkorb", "Nährstoffe"] },
+    { "id": "gehirn8", "k": "gehirn", "typ": "offen", "frage": "Nenne die vier Aufgaben des Gehirns.", "muster": ["Denken und Erinnern", "Bewegen", "Fühlen", "Wahrnehmen"] },
+
+    { "id": "leber1", "k": "leber", "typ": "bild", "bild": "leber.svg", "teile": [["die Vene", 176, 30], ["die Aorta", 214, 30], ["der rechte Leberlappen", 84, 126], ["der linke Leberlappen", 276, 98], ["die Gallenblase", 122, 206]], "erkl": "Blau steht für sauerstoffarmes Blut, Rot für sauerstoffreiches." },
+    { "id": "leber2", "k": "leber", "typ": "mc", "frage": "Wo liegt die Leber?", "antworten": ["rechts im Oberbauch", "links im Unterbauch", "in der Mitte der Brust", "neben der Harnblase"] },
+    { "id": "leber3", "k": "leber", "typ": "mc", "frage": "Wobei hilft die Galle?", "antworten": ["beim Verdauen von Fetten", "beim Atmen", "beim Filtern von Urin", "beim Verschließen von Wunden"] },
+    { "id": "leber4", "k": "leber", "typ": "wf", "text": "Die Leber entfernt schädliche Stoffe aus dem Blut.", "richtig": true },
+    { "id": "leber5", "k": "leber", "typ": "wf", "text": "Galle wird im Magen hergestellt.", "richtig": false, "erkl": "Galle stellt die Leber her." },
+    { "id": "leber6", "k": "leber", "typ": "wf", "text": "Die Leber ist in zwei große Lappen unterteilt.", "richtig": true },
+    { "id": "leber7", "k": "leber", "typ": "luecke", "text": "Die Leber {reinigt} das Blut. Sie stellt {Galle} her, die beim Verdauen von {Fetten} hilft. Nahrung wandelt sie in eine Art {Zucker} um.", "extra": ["Urin", "pumpt"] },
+    { "id": "leber8", "k": "leber", "typ": "eingabe", "frage": "Wie heißt die Flüssigkeit, die die Leber herstellt?", "loesung": ["Galle", "Gallenflüssigkeit"] },
+    { "id": "leber9", "k": "leber", "typ": "offen", "frage": "Nenne mindestens drei Aufgaben der Leber.", "muster": ["Sie reinigt das Blut von schädlichen Stoffen.", "Sie wandelt Nahrung in eine Art Zucker um, der Energie liefert.", "Sie stellt Galle her, die beim Verdauen von Fetten hilft."] },
+
+    { "id": "magen1", "k": "magen", "typ": "bild", "bild": "magen.svg", "teile": [["die Speiseröhre", 152, 44], ["der Magen", 250, 150], ["der Zwölffingerdarm", 72, 246]] },
+    { "id": "magen2", "k": "magen", "typ": "mc", "frage": "Womit wird die Nahrung im Magen vermischt?", "antworten": ["mit Magensäure und Verdauungssäften", "mit Blut und Sauerstoff", "mit Urin", "mit Primärharn"] },
+    { "id": "magen3", "k": "magen", "typ": "wf", "text": "Der Magen hat starke Muskeln, die den Speisebrei mischen.", "richtig": true, "erkl": "Sie ziehen sich zusammen, entspannen sich und schieben den Brei weiter in den Darm." },
+    { "id": "magen4", "k": "magen", "typ": "wf", "text": "Der Magen gehört zum Blutkreislauf und nicht zur Verdauung.", "richtig": false, "erkl": "Er ist ein wichtiger Teil des Verdauungssystems." },
+    { "id": "magen5", "k": "magen", "typ": "reihe", "frage": "Welchen Weg nimmt dein Pausenbrot?", "schritte": ["Mund", "Speiseröhre", "Magen", "Zwölffingerdarm", "übriger Dünndarm", "Dickdarm"], "erkl": "Der Zwölffingerdarm ist der erste Abschnitt des Dünndarms." },
+    { "id": "magen6", "k": "magen", "typ": "eingabe", "frage": "Durch welche Röhre gelangt das Essen in den Magen?", "loesung": ["Speiseröhre"] },
+    { "id": "magen7", "k": "magen", "typ": "luecke", "text": "Der Magen liegt im {oberen} Bereich des Bauches. Er {zerkleinert} und verarbeitet die Nahrung. Danach kommt sie in den {Darm}.", "extra": ["unteren", "Herzvorhof"] },
+    { "id": "magen8", "k": "magen", "typ": "offen", "frage": "Was passiert mit dem Essen im Magen?", "muster": ["Es wird mit Magensäure und Verdauungssäften vermischt.", "Es wird in kleinere Teile zerlegt, damit der Körper Nährstoffe aufnehmen kann.", "Muskeln mischen den Brei und schieben ihn in den Darm."] },
+
+    { "id": "darm1", "k": "darm", "typ": "bild", "bild": "darm.svg", "teile": [["der Dickdarm", 180, 72], ["der Dünndarm", 180, 180], ["der Blinddarm", 68, 240], ["der Mastdarm", 190, 284]], "erkl": "Der Dickdarm liegt wie ein Rahmen um den Dünndarm." },
+    { "id": "darm2", "k": "darm", "typ": "mc", "frage": "Was entzieht der Dickdarm der Nahrung?", "antworten": ["Wasser", "Energie", "Sauerstoff", "Galle"], "erkl": "Merke: Dünndarm = Nährstoffe, Dickdarm = Wasser." },
+    { "id": "darm3", "k": "darm", "typ": "mc", "frage": "Was passiert im Dünndarm?", "antworten": ["Nährstoffe werden aufgenommen", "Urin wird gespeichert", "Blut wird gepumpt", "Galle wird hergestellt"] },
+    { "id": "darm4", "k": "darm", "typ": "wf", "text": "Der Dünndarm ist länger als der Dickdarm.", "richtig": true, "erkl": "Dünndarm: etwa 3 bis 5 Meter. Dickdarm: etwa 1,5 Meter." },
+    { "id": "darm5", "k": "darm", "typ": "wf", "text": "Die Nahrung kommt zuerst in den Dickdarm und dann in den Dünndarm.", "richtig": false, "erkl": "Der Dünndarm ist der erste Teil." },
+    { "id": "darm6", "k": "darm", "typ": "wf", "text": "Im Dickdarm wird der Nahrung Wasser entzogen.", "richtig": true },
+    { "id": "darm7", "k": "darm", "typ": "luecke", "text": "Im Dünndarm nimmt der Körper {Nährstoffe} auf. Er braucht sie für {Energie} und Gesundheit. Im Dickdarm wird {Wasser} entzogen. Der Rest wird als {Kot} ausgeschieden.", "extra": ["Sauerstoff", "Urin"], "erkl": "Achtung, das wird leicht verwechselt: Nährstoffe geben Energie, der Dickdarm entzieht Wasser." },
+    { "id": "darm8", "k": "darm", "typ": "paare", "paare": [["Dünndarm", "nimmt Nährstoffe auf"], ["Dickdarm", "entzieht Wasser"], ["Magen", "mischt Nahrung mit Säure"], ["Speiseröhre", "bringt Essen in den Magen"], ["Leber", "stellt Galle her"]] },
+    { "id": "darm9", "k": "darm", "typ": "offen", "frage": "Beschreibe die Aufgaben von Dünndarm und Dickdarm.", "muster": ["Im Dünndarm wird die Nahrung in kleine Teile zerlegt.", "Im Dünndarm werden Nährstoffe aufgenommen, die der Körper für Energie und Gesundheit braucht.", "Im Dickdarm wird Wasser entzogen.", "Was der Körper nicht braucht, wird als Kot ausgeschieden."] },
+
+    { "id": "milz1", "k": "milz", "typ": "bild", "bild": "karte.svg", "frage": "Wo liegen die Organe?", "teile": [["das Gehirn", 180, 40], ["die Lunge", 146, 196], ["das Herz", 197, 202], ["die Leber", 148, 254], ["die Milz", 239, 256], ["der Magen", 204, 282], ["die Nieren", 127, 304], ["der Darm", 180, 366], ["die Harnblase", 180, 434]], "erkl": "Die Milz liegt neben dem Magen, die Leber auf der anderen Seite." },
+    { "id": "milz2", "k": "milz", "typ": "mc", "frage": "Was ist eine Aufgabe der Milz?", "antworten": ["alte rote Blutkörperchen entfernen", "Urin speichern", "Blut pumpen", "Galle herstellen"] },
+    { "id": "milz3", "k": "milz", "typ": "wf", "text": "Ohne Milz kann ein Mensch nicht leben.", "richtig": false, "erkl": "Doch, Menschen können ohne Milz leben. Leber und andere Organe übernehmen ihre Aufgaben." },
+    { "id": "milz4", "k": "milz", "typ": "wf", "text": "Die Milz liegt in der Nähe des Magens.", "richtig": true },
+    { "id": "milz5", "k": "milz", "typ": "eingabe", "frage": "Welches Organ entfernt alte rote Blutkörperchen und liegt neben dem Magen?", "loesung": ["Milz"] },
+
+    { "id": "nieren1", "k": "nieren", "typ": "bild", "bild": "harnwege.svg", "teile": [["die rechte Niere", 62, 106], ["die linke Niere", 298, 106], ["die Harnleiter", 120, 200, 240, 200], ["die Harnblase", 180, 300], ["die Harnröhre", 180, 364]], "erkl": "Leiter oder Röhre? Die Harnleiter leiten zur Blase, die Harnröhre führt hinaus." },
+    { "id": "nieren2", "k": "nieren", "typ": "mc", "frage": "Wo liegen die Nieren?", "antworten": ["links und rechts neben der Wirbelsäule", "unter der Harnblase", "über dem Herzen", "im Brustkorb neben der Lunge"] },
+    { "id": "nieren3", "k": "nieren", "typ": "mc", "frage": "Wie viel Blut filtern die Nieren ungefähr am Tag?", "antworten": ["1500 Liter", "15 Liter", "150 Liter", "15 000 Liter"], "erkl": "Das Blut fließt dabei viele Male durch die Nieren." },
+    { "id": "nieren4", "k": "nieren", "typ": "eingabe", "frage": "Wie heißen die winzigen Filtereinheiten in der Niere?", "loesung": ["Nephrone", "Nephronen", "Nephron"] },
+    { "id": "nieren5", "k": "nieren", "typ": "wf", "text": "Man kann mit nur einer Niere leben.", "richtig": true },
+    { "id": "nieren6", "k": "nieren", "typ": "wf", "text": "Primärharn und Endharn sind dasselbe.", "richtig": false, "erkl": "Im Primärharn sind noch viele Stoffe, die der Körper behalten will. Erst der Endharn ist der Urin." },
+    { "id": "nieren7", "k": "nieren", "typ": "wf", "text": "Wer wenig trinkt, entlastet seine Nieren.", "richtig": false, "erkl": "Zu wenig trinken belastet die Nieren. Abfallstoffe werden dann schlechter ausgeschieden." },
+    { "id": "nieren8", "k": "nieren", "typ": "reihe", "frage": "Wie entsteht Urin und wohin fließt er?", "schritte": ["Nephrone filtern das Blut", "Primärharn entsteht", "Wichtige Stoffe gehen zurück ins Blut", "Endharn sammelt sich im Nierenbecken", "Harnleiter", "Harnblase"] },
+    { "id": "nieren9", "k": "nieren", "typ": "luecke", "text": "Die Nieren trennen {nützliche} Stoffe von {Abfallstoffen}. Wasser und {Mineralstoffe} behält der Körper, {Harnstoff} scheidet er aus.", "extra": ["Hämoglobin", "schädliche"] },
+    { "id": "nieren10", "k": "nieren", "typ": "mc", "frage": "Welches Getränk ist für die Nieren am besten?", "antworten": ["Wasser", "Cola", "Limonade", "Energydrink"], "erkl": "Auch ungesüßter Tee ist gut." },
+    { "id": "nieren11", "k": "nieren", "typ": "offen", "frage": "Erkläre, wie Urin entsteht.", "muster": ["Die Nephrone in den Nieren filtern das Blut.", "Zuerst entsteht Primärharn, der noch viele wichtige Stoffe enthält.", "Die wichtigen Stoffe gehen zurück ins Blut.", "Übrig bleibt der Endharn, also der Urin."] },
+    { "id": "nieren12", "k": "nieren", "typ": "offen", "frage": "Warum ist regelmäßiges Trinken wichtig?", "muster": ["Die Nieren brauchen Flüssigkeit, um gut zu arbeiten.", "Sonst werden Abfallstoffe schlechter ausgeschieden.", "Trinken hilft, Keime auszuspülen."] },
+
+    { "id": "blase1", "k": "blase", "typ": "mc", "frage": "Welche Aufgabe hat die Harnblase?", "antworten": ["Urin speichern", "Blut filtern", "Nahrung verdauen", "Urin herstellen"], "erkl": "Hergestellt wird der Urin in den Nieren." },
+    { "id": "blase2", "k": "blase", "typ": "mc", "frage": "Wie viel Urin passt ungefähr in die Blase?", "antworten": ["300 bis 500 Milliliter", "30 bis 50 Milliliter", "3 bis 5 Liter", "1500 Liter"] },
+    { "id": "blase3", "k": "blase", "typ": "wf", "text": "Die volle Blase schickt ein Signal an das Gehirn.", "richtig": true },
+    { "id": "blase4", "k": "blase", "typ": "wf", "text": "Die Harnröhre verbindet die Nieren mit der Blase.", "richtig": false, "erkl": "Das sind die Harnleiter. Die Harnröhre führt aus der Blase nach draußen." },
+    { "id": "blase5", "k": "blase", "typ": "eingabe", "frage": "Welcher Muskel öffnet sich beim Wasserlassen?", "loesung": ["Schließmuskel", "Blasenschließmuskel"] },
+    { "id": "blase6", "k": "blase", "typ": "paare", "paare": [["Harnleiter", "von der Niere zur Blase"], ["Harnröhre", "von der Blase nach draußen"], ["Blasen­entzündung", "Brennen beim Wasserlassen"], ["Nierensteine", "harte Ablagerungen, starke Schmerzen"], ["Nephrone", "winzige Filter in der Niere"]] },
+    { "id": "blase7", "k": "blase", "typ": "reihe", "frage": "Die Blase ist voll. Was passiert nacheinander?", "schritte": ["Die Blase schickt ein Signal ans Gehirn", "Du merkst, dass du zur Toilette musst", "Der Schließmuskel öffnet sich", "Urin fließt durch die Harnröhre"] },
+    { "id": "blase8", "k": "blase", "typ": "offen", "frage": "Beschreibe, was passiert, wenn deine Blase voll ist.", "muster": ["Die Blase sendet ein Signal an das Gehirn.", "Man merkt, dass man zur Toilette muss.", "Der Schließmuskel öffnet sich und die Blase zieht sich zusammen.", "Der Urin fließt durch die Harnröhre hinaus."] },
+
+    { "id": "blut1", "k": "blut", "typ": "paare", "paare": [["Hämoglobin", "roter Blutfarbstoff"], ["Puls", "spürbarer Herzschlag an einer Arterie"], ["Blutgefäße", "Röhren, durch die das Blut fließt"], ["Blut­gerinnung", "verschließt kleine Wunden"], ["Blutspende", "freiwillige Abgabe von Blut, um anderen zu helfen"]] },
+    { "id": "blut2", "k": "blut", "typ": "paare", "paare": [["Arterien", "führen Blut vom Herzen weg"], ["Venen", "führen Blut zum Herzen hin"], ["Sauerstoff", "kommt von der Lunge zu den Körperzellen"], ["Kohlenstoff­dioxid", "kommt von den Körperzellen zur Lunge"], ["Blut­kreislauf", "Weg des Blutes durch Herz, Lunge und Körper"]] },
+    { "id": "blut3", "k": "blut", "typ": "mc", "frage": "Wer wehrt Krankheitserreger ab?", "antworten": ["weiße Blutkörperchen", "rote Blutkörperchen", "Hämoglobin", "Kohlenstoffdioxid"] },
+    { "id": "blut4", "k": "blut", "typ": "mc", "frage": "Welche Blutgruppe gibt es nicht?", "antworten": ["C", "A", "AB", "0"], "erkl": "Es gibt A, B, AB und 0 (Null)." },
+    { "id": "blut5", "k": "blut", "typ": "wf", "text": "Arterien führen das Blut vom Herzen weg.", "richtig": true, "erkl": "Eselsbrücke: **A** wie Arterie, **a** wie ab vom Herzen." },
+    { "id": "blut6", "k": "blut", "typ": "wf", "text": "Kohlenstoffdioxid wird von der Lunge zu den Körperzellen gebracht.", "richtig": false, "erkl": "Umgekehrt: von den Körperzellen zur Lunge. Dort atmen wir es aus." },
+    { "id": "blut7", "k": "blut", "typ": "wf", "text": "Den Puls spürt man an einer Vene.", "richtig": false, "erkl": "Man spürt ihn an einer Arterie." },
+    { "id": "blut8", "k": "blut", "typ": "eingabe", "frage": "Wie heißt der rote Blutfarbstoff?", "loesung": ["Hämoglobin"] },
+    { "id": "blut9", "k": "blut", "typ": "luecke", "text": "{Arterien} führen Blut vom Herzen weg, {Venen} führen es zurück. Die Blutgerinnung verschließt {Wunden}.", "extra": ["Bronchien", "Klappen"] },
+    { "id": "blut10", "k": "blut", "typ": "offen", "frage": "Was transportiert das Blut zwischen Lunge und Körperzellen?", "muster": ["Sauerstoff: von der Lunge zu den Körperzellen", "Kohlenstoffdioxid: von den Körperzellen zurück zur Lunge"] }
+  ]
+}

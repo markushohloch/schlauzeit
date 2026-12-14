@@ -1,0 +1,34 @@
+// Prüft alle Themen auf Tippfehler in der Struktur: node pruefen.mjs
+import { readFileSync, existsSync } from 'node:fs';
+const hier = new URL('.', import.meta.url);
+const lies = p => JSON.parse(readFileSync(new URL(p, hier), 'utf8'));
+const fehler = [];
+const braucht = {
+  wf: a => typeof a.text === 'string' && typeof a.richtig === 'boolean',
+  mc: a => a.frage && a.antworten?.length >= 2 && new Set(a.antworten).size === a.antworten.length,
+  eingabe: a => a.frage && a.loesung?.length,
+  luecke: a => /\{.+?\}/.test(a.text || ''),
+  paare: a => a.paare?.length >= 3 && a.paare.every(p => p.length === 2),
+  reihe: a => a.frage && a.schritte?.length >= 3,
+  bild: a => a.bild && a.teile?.length >= 2 && a.teile.every(t => t.length === 3 || t.length === 5),
+  offen: a => a.frage && a.muster?.length
+};
+for (const t of lies('themen/index.json')) {
+  const ordner = `themen/${t.id}/`, d = lies(ordner + 'thema.json'), ids = new Set(), kap = new Set(d.kapitel.map(k => k.id));
+  const melde = s => fehler.push(`${t.id}: ${s}`);
+  if (d.id !== t.id) melde('id in thema.json passt nicht zum Ordner');
+  for (const a of d.aufgaben) {
+    if (ids.has(a.id)) melde(`${a.id} doppelt`);
+    ids.add(a.id);
+    if (!kap.has(a.k)) melde(`${a.id}: Kapitel „${a.k}“ fehlt`);
+    if (!braucht[a.typ]?.(a)) melde(`${a.id}: Angaben für Typ „${a.typ}“ unvollständig`);
+    if (a.bild && !existsSync(new URL(ordner + a.bild, hier))) melde(`${a.id}: Bild ${a.bild} fehlt`);
+  }
+  for (const k of kap) {
+    if (!d.aufgaben.some(a => a.k === k)) melde(`Kapitel ${k} hat keine Aufgaben`);
+    if (d.karte && !readFileSync(new URL(ordner + d.karte, hier), 'utf8').includes(`data-k="${k}"`)) melde(`Kapitel ${k} fehlt auf der Karte`);
+  }
+  console.log(`${t.id}: ${d.kapitel.length} Kapitel, ${d.aufgaben.length} Aufgaben`);
+}
+console.log(fehler.length ? fehler.join('\n') : 'Alles in Ordnung');
+process.exit(fehler.length ? 1 : 0);

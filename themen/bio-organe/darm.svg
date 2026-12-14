@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 330">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="#5b2430" stroke-width="24" d="M110 222C134 226 120 196 142 198S158 226 180 218S196 192 218 200S250 196 238 178S204 176 188 170S150 182 132 172S112 142 134 138S168 154 186 142S222 128 240 138"/>
+<path stroke="#f6b5ac" stroke-width="18" d="M110 222C134 226 120 196 142 198S158 226 180 218S196 192 218 200S250 196 238 178S204 176 188 170S150 182 132 172S112 142 134 138S168 154 186 142S222 128 240 138"/>
+<path stroke="#5b2430" stroke-width="13" d="M72 256C80 276 66 284 76 304"/><path stroke="#d9655f" stroke-width="7" d="M72 256C80 276 66 284 76 304"/>
+<path stroke="#5b2430" stroke-width="46" d="M68 240V72H292V214Q290 248 246 248Q196 246 190 270"/>
+<path stroke="#5b2430" stroke-width="50" stroke-dasharray=".1 28" d="M68 240V72H292V214Q290 248 246 248Q196 246 190 270"/>
+<path stroke="#d9655f" stroke-width="40" d="M68 240V72H292V214Q290 248 246 248Q196 246 190 270"/>
+<path stroke="#d9655f" stroke-width="44" stroke-dasharray=".1 28" d="M68 240V72H292V214Q290 248 246 248Q196 246 190 270"/>
+<path stroke="#f09a92" stroke-width="5" d="M62 236V66H286"/>
+</g>
+<path fill="#c24a4c" stroke="#5b2430" stroke-width="3" d="M168 262C160 290 176 300 180 324H200C204 300 220 290 212 262Z"/>
+</svg>
