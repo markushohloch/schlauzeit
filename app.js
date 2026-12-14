@@ -29,6 +29,11 @@ const bildVon = name => bilder[`${thema.id}/${name}`];
 const hole = async (u, art) => { const r = await fetch(u); if (!r.ok) throw new Error(u); return r[art](); };
 async function ladeThema(id) {
   const t = await hole(`themen/${id}/thema.json`, 'json');
+  // aus jeder Vokabel wird eine Aufgabe, dazu je Kapitel einmal „Paare finden“
+  for (const k of t.kapitel) if (k.vokabeln) {
+    t.aufgaben.push(...k.vokabeln.map(([en, de, satz, auch]) => ({ id: 'v:' + en, k: k.id, typ: 'vokabel', en, de, satz, auch: auch || [] })));
+    t.aufgaben.push({ id: 'p:' + k.id, k: k.id, typ: 'paare', paare: k.vokabeln.map(v => [v[0], v[1]]) });
+  }
   const namen = new Set(t.aufgaben.filter(a => a.bild).map(a => a.bild));
   if (t.karte) namen.add(t.karte);
   await Promise.all([...namen].map(async n => { bilder[`${id}/${n}`] = await hole(`themen/${id}/${n}`, 'text'); }));
@@ -55,6 +60,18 @@ function merke(a, wert) {
   sichern();
   return plus;
 }
+
+/* ---------- Aussprache ---------- */
+const sprechen = en => {
+  if (!('speechSynthesis' in window)) return;
+  const u = new SpeechSynthesisUtterance(en.replace(/\(.*?\)|…/g, '').replace(/\bsth\b/g, 'something').replace(/\bsb\b/g, 'somebody'));
+  u.lang = thema.sprache || 'en-US';
+  u.rate = .9;
+  speechSynthesis.cancel();
+  speechSynthesis.speak(u);
+};
+const ton = en => `<button class="ton" type="button" data-ton="${esc(en)}" aria-label="${esc(en)} anhören"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 8.500a5 5 0 0 1 0 7M18.500 6a8.500 8.500 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>`;
+app.addEventListener('click', e => { const b = e.target.closest('[data-ton]'); if (b) sprechen(b.dataset.ton); });
 
 /* ---------- Profile ---------- */
 function profile() {
@@ -117,11 +134,12 @@ const bunteRunde = () => runde(waehle(thema.aufgaben.filter(a => a.typ !== 'offe
 function start() {
   const wort = thema.loesungswoerter?.length && thema.aufgaben.filter(a => a.typ === 'wf').length >= 8;
   const paare = thema.aufgaben.filter(a => a.typ === 'paare');
+  const nav = `${thema.karte ? `<div class="karte">${bildVon(thema.karte)}</div>`
+      : `<div style="margin-top:16px">${thema.kapitel.map(k => `<button class="zeile" data-k="${esc(k.id)}"><span style="flex:1"><b>${esc(k.titel)}</b></span><span class="pz"></span></button>`).join('')}</div>`}`;
+  const knoepfe = `<div class="unten" style="margin:0;padding:0"><button class="haupt" id="mix">Bunte Runde starten</button></div>
+    <div class="reihe">${wort ? '<button class="neben" id="wort">Lösungs&shy;wort</button>' : ''}${paare.length ? '<button class="neben" id="paar">Paare finden</button>' : ''}<button class="neben" id="probe">Probe&shy;arbeit</button></div>`;
   zeige(`<div class="kopf"><button class="rund" id="zur" aria-label="Zurück">${ZURUECK}</button><b>${esc(thema.titel)}</b><span class="punkte">${ich().punkte || 0} Punkte</span></div>
-    ${thema.karte ? `<div class="karte">${bildVon(thema.karte)}</div>`
-      : `<div style="margin-top:16px">${thema.kapitel.map(k => `<button class="zeile" data-k="${esc(k.id)}"><span style="flex:1"><b>${esc(k.titel)}</b></span><span class="pz"></span></button>`).join('')}</div>`}
-    <div class="unten" style="padding:0"><button class="haupt" id="mix">Bunte Runde starten</button></div>
-    <div class="reihe">${wort ? '<button class="neben" id="wort">Lösungs&shy;wort</button>' : ''}${paare.length ? '<button class="neben" id="paar">Paare finden</button>' : ''}<button class="neben" id="probe">Probe&shy;arbeit</button></div>`);
+    ${thema.karte ? nav + knoepfe : '<div style="height:12px"></div>' + knoepfe + nav}`);
   $('#zur').onclick = auswahl;
   $$('[data-k]').forEach(g => {
     const k = thema.kapitel.find(x => x.id === g.dataset.k), p = fortschritt(k.id);
@@ -136,7 +154,7 @@ function start() {
   });
   $('#mix').onclick = bunteRunde;
   if (wort) $('#wort').onclick = loesungswort;
-  const paarRunde = () => runde(mische(paare).slice(0, 3), { nochmal: paarRunde });
+  const paarRunde = () => runde(waehle(paare, 3), { nochmal: paarRunde });
   if (paare.length) $('#paar').onclick = paarRunde;
   $('#probe').onclick = probearbeit;
 }
@@ -146,7 +164,7 @@ function kapitel(k) {
   const ueben = () => runde(waehle(a.filter(x => x.typ !== 'offen'), 8), { zurueck, nochmal: ueben });
   zeige(`<div class="kopf"><button class="rund" id="zur" aria-label="Zurück">${ZURUECK}</button><div class="balken"><i style="width:${p}%"></i></div><b>${p} %</b></div>
     <h1>${esc(k.titel)}</h1>
-    <section class="blatt"><h2>Das musst du wissen</h2><ul class="fakten">${k.fakten.map(f => `<li>${fett(f)}</li>`).join('')}${(k.zusatz || []).map(f => `<li><span class="zusatz">Zusatzwissen</span> ${fett(f)}</li>`).join('')}</ul></section>
+    <section class="blatt">${k.vokabeln ? `<h2>${k.vokabeln.length} Vokabeln</h2><p class="art">${esc(k.quelle || '')}</p><ul class="fakten">${k.vokabeln.map(([en, de]) => `<li class="vok">${ton(en)}<span><b lang="en">${esc(en)}</b><br>${esc(de)}</span></li>`).join('')}</ul>` : ''}${k.fakten ? `<h2>Das musst du wissen</h2><ul class="fakten">${k.fakten.map(f => `<li>${fett(f)}</li>`).join('')}${(k.zusatz || []).map(f => `<li><span class="zusatz">Zusatzwissen</span> ${fett(f)}</li>`).join('')}</ul>` : ''}</section>
     <div class="unten" style="margin:0;padding:0"><button class="haupt" id="los">Üben</button>${offen.length ? '<button class="neben" id="offen">In eigenen Worten erklären</button>' : ''}</div>`);
   $('#zur').onclick = start;
   $('#los').onclick = ueben;
@@ -185,14 +203,14 @@ function runde(aufgaben, opt) {
   };
   naechste();
 }
-const titelVon = a => a.typ === 'bild' ? a.frage || 'Beschrifte das Bild' : a.frage || a.text?.replace(/\{.+?\}/g, '___') || 'Finde die Paare';
+const titelVon = a => a.typ === 'vokabel' ? `${a.en} = ${a.de}` : a.typ === 'bild' ? a.frage || 'Beschrifte das Bild' : a.frage || a.text?.replace(/\{.+?\}/g, '___') || 'Finde die Paare';
 function abschluss(ergebnis, punkte, opt) {
   const q = ergebnis.reduce((s, e) => s + e.wert, 0) / ergebnis.length, f = ergebnis.filter(e => e.wert < .99);
   const n = q >= .9 ? 3 : q >= .65 ? 2 : q >= .35 ? 1 : 0;
   zeige(`<div class="sterne" role="img" aria-label="${n} von 3 Sternen">${[1, 2, 3].map(x => `<svg viewBox="0 0 24 24" class="${x <= n ? 'an' : ''}">${STERN}</svg>`).join('')}</div>
     <h1 class="mitte">${esc(opt.titel || (n === 3 ? 'Das sitzt!' : n === 2 ? 'Gut gemacht!' : 'Dranbleiben, das wird!'))}</h1>
     <p class="mitte">${Math.round(q * 100)} % richtig, ${punkte} Punkte dazu</p>
-    ${f.length ? `<section class="blatt" style="flex:none"><h2>Schau dir das nochmal an</h2>${f.map(({ a, deine, richtig }) => `<div class="fehler"><p><b>${fett(titelVon(a))}</b></p>${deine && a.typ !== 'wf' ? `<p>Deine Antwort: ${esc(deine)}</p>` : ''}${richtig ? `<p>${a.typ === 'wf' ? `Die Aussage ist ${esc(richtig)}.` : (a.typ === 'bild' ? '' : 'Richtig: ') + esc(richtig)}</p>` : ''}${a.erkl ? `<p>${fett(a.erkl)}</p>` : ''}</div>`).join('')}</section>` : ''}
+    ${f.length ? `<section class="blatt" style="flex:none"><h2>Schau dir das nochmal an</h2>${f.map(({ a, deine, richtig }) => `<div class="fehler"><p><b>${fett(titelVon(a))}</b></p>${deine && a.typ !== 'wf' ? `<p>Deine Antwort: ${esc(deine)}</p>` : ''}${richtig && a.typ !== 'vokabel' ? `<p>${a.typ === 'wf' ? `Die Aussage ist ${esc(richtig)}.` : (a.typ === 'bild' ? '' : 'Richtig: ') + esc(richtig)}</p>` : ''}${a.erkl ? `<p>${fett(a.erkl)}</p>` : ''}</div>`).join('')}</section>` : ''}
     <div class="unten">${opt.nochmal ? '<button class="haupt" id="noch">Neue Runde</button><button class="neben" id="heim">Zurück</button>' : '<button class="haupt" id="heim">Zurück</button>'}</div>`);
   $('#heim').onclick = opt.zurueck;
   if (opt.nochmal) $('#noch').onclick = opt.nochmal;
@@ -228,15 +246,36 @@ const ARTEN = {
       e.preventDefault();
       const roh = ein.value.trim();
       if (!roh) return;
-      const norm = s => s.toLowerCase().replace(/^(der|die|das|ein|eine|the|to)\s+/, '').replace(/ß/g, 'ss').replace(/,/g, '.').replace(/\s+/g, ' ').trim();
+      const norm = s => (a.genau ? s.toLowerCase() : s.toLowerCase().replace(/^(der|die|das|ein|eine|the|to)\s+/, '')).replace(/[’‘`´]/g, "'").replace(/\s*[.!?…]+$/, '').replace(/ß/g, 'ss').replace(/,/g, '.').replace(/\s+/g, ' ').trim();
       // ein Tippfehler zählt als „fast“, außer bei Zahlen, kurzen Wörtern und "genau": true
-      const abst = Math.min(...a.loesung.map(l => /\d/.test(l) || l.length < 5 || a.genau ? (norm(l) === norm(roh) ? 0 : 9) : abstand(norm(l), norm(roh))));
+      const abst = Math.min(...[...a.loesung, ...(a.auch || [])].map(l => /\d/.test(l) || l.length < 5 || a.genau ? (norm(l) === norm(roh) ? 0 : 9) : abstand(norm(l), norm(roh))));
       ein.disabled = true;
       ein.blur();
       $('form button', el).remove();
       if (!probe) ein.classList.add(abst < 2 ? 'ja' : 'nein');
       fertig(abst === 0 ? 1 : abst === 1 ? .8 : 0, roh, a.loesung[0]);
     };
+  },
+  // erst erkennen (Englisch → Deutsch), ab dem ersten Erfolg selbst schreiben (Deutsch → Englisch)
+  vokabel(a, el, fertig, probe) {
+    const satz = a.satz ? a.satz.replace(/\{\}/g, '_____') : '', ende = (w, deine, richtig) => {
+      if (!probe) el.insertAdjacentHTML('beforeend', `<div class="vok ganz">${ton(a.en)}<span><b lang="en">${esc(a.en)}</b><br>${esc(a.de)}</span></div>`);
+      fertig(w, deine, richtig);
+    };
+    if (probe || standVon(thema)[a.id]?.b) {
+      ARTEN.eingabe({ frage: a.de, loesung: [a.en], auch: a.auch }, el, ende, probe);
+      $('.art', el).textContent = 'Wie heißt das auf Englisch?';
+      $('#ein', el).lang = 'en';
+      if (satz) $('.frage', el).insertAdjacentHTML('afterend', `<p class="satz" lang="en">${esc(satz)}</p>`);
+      return;
+    }
+    // falsche Antworten aus demselben Kapitel, aber keine mit gemeinsamen Wörtern
+    const teile = s => s.toLowerCase().split(/[^a-zäöüß]+/).filter(w => w.length > 3);
+    const andere = mische(thema.kapitel.find(k => k.id === a.k).vokabeln).map(v => v[1]).filter(d => d !== a.de && !teile(d).some(w => teile(a.de).includes(w)));
+    ARTEN.mc({ frage: a.en, antworten: [a.de, ...andere.slice(0, 3)] }, el, ende, probe);
+    $('.art', el).textContent = 'Was bedeutet das?';
+    $('.frage', el).lang = 'en';
+    $('.frage', el).insertAdjacentHTML('beforeend', ' ' + ton(a.en));
   },
   luecke(a, el, fertig, probe) {
     const loes = [...a.text.matchAll(/\{(.+?)\}/g)].map(m => m[1]), voll = loes.map(() => null);

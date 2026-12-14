@@ -100,3 +100,11 @@ label{display:block;font-weight:700;margin-bottom:6px}
 .unten{margin-top:auto;display:grid;gap:12px;padding-top:12px}
 .link{background:none;text-decoration:underline;text-underline-offset:3px;padding:0 10px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Vokabeln */
+.frage{white-space:pre-line}
+.ton{min-height:44px;width:44px;padding:0;border-radius:50%;background:#e5f1f0;color:var(--grund);flex:none;vertical-align:middle}
+.ton svg{width:24px;height:24px;display:block;margin:auto}
+.vok{display:flex;gap:12px;align-items:center}
+.vok.ganz{margin-top:16px}
+.satz{font-size:18px;margin:-6px 0 18px;color:var(--leise)}

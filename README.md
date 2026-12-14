@@ -25,6 +25,8 @@ Lern-App für das Handy. Statische Webseite ohne Build-Schritt und ohne Server. 
 | `bild` | `bild` (SVG), `teile`: `[Name, x, y]` oder `[Name, x, y, x2, y2]` |
 | `offen` | `frage`, `muster` (Stichpunkte zum Selbstvergleich) |
 
+**Vokabeln** stehen im Kapitel statt `fakten`: `"vokabeln": [["word", "Übersetzung", "Example with {}.", ["weitere gültige Antwort"]]]`. Die App macht daraus selbst Aufgaben: erst auswählen, dann schreiben. `sprache` im Thema (z. B. `en-US`) steuert die Aussprache. Beispielsätze selbst formulieren.
+
 Überall möglich: `erkl` (Erklärung nach der Antwort), `zusatz: true` (steht nicht auf den Arbeitsblättern).
 Optional je Thema: `karte` (SVG mit `<g data-k="kapitel">` als Navigation), `loesungswoerter`.
 

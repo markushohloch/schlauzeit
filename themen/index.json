@@ -1,3 +1,4 @@
 [
-  { "id": "bio-organe", "fach": "Biologie", "titel": "Organe und Blut", "stufe": 6, "farbe": "#ff9b85" }
+  { "id": "bio-organe", "fach": "Biologie", "titel": "Organe und Blut", "stufe": 6, "farbe": "#ff9b85" },
+  { "id": "englisch-klasse-8-dez", "fach": "Englisch", "titel": "Kids in America", "stufe": 8, "farbe": "#b9c8ff" }
 ]
