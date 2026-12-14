@@ -29,6 +29,8 @@ Bei falschen Antworten zeigt die App die Lösung, oft mit einer kurzen Erklärun
 
 ## Themen
 
+Die Aufgaben greifen auf, was in den jeweiligen Klassenstufen an einem Gymnasium in Hessen behandelt wurde. An anderen Schulen und in anderen Bundesländern kann der Stoff abweichen.
+
 | Fach | Thema | Inhalt |
 |---|---|---|
 | Biologie | Organe und Blut | Organe von Gehirn bis Harnblase, Blut und Blutgruppen |

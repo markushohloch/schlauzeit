@@ -1,6 +1,6 @@
 'use strict';
 {
-const VERSION = '2026-12-14T19:13:54'; // setzt version.mjs bei jedem Commit
+const VERSION = '2026-12-14T19:23:08'; // setzt version.mjs bei jedem Commit
 const app = document.getElementById('app');
 const LAGER = 'schlauzeit.v1';
 const ZIEL = 3; // so oft richtig in Folge, dann sitzt eine Aufgabe
