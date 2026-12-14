@@ -1,37 +1,49 @@
-# Schlauzeit
+<p align="center"><img src="icon-192.png" width="96" alt=""></p>
 
-Lern-App für das Handy. Statische Webseite ohne Build-Schritt und ohne Server. Profile und Lernstand liegen nur im Browser des Geräts.
+<h1 align="center">Schlauzeit</h1>
 
-## Testen
+<p align="center">Für die Klassenarbeit üben, am Handy und in kurzen Runden.</p>
 
-`python -m http.server 8080` in diesem Ordner starten, dann http://localhost:8080 öffnen.
+<p align="center"><a href="https://markushohloch.github.io/schlauzeit/"><b>App öffnen</b></a></p>
 
-## Neues Thema anlegen
+<p align="center">
+  <img src="bilder/karte.png" width="31%" alt="Körperkarte, auf der man die Organe antippt">
+  <img src="bilder/beschriften.png" width="31%" alt="Aufgabe: Teile des Magens auf einer Zeichnung finden">
+  <img src="bilder/luecken.png" width="31%" alt="Gelöster englischer Lückentext mit Erklärung">
+</p>
 
-1. Ordner `themen/<id>/` mit einer `thema.json` anlegen (Vorlage: `themen/bio-organe/thema.json`).
-2. Das Thema in `themen/index.json` eintragen. `stufe` ist die Klasse, für die es zuerst angezeigt wird.
-3. `node pruefen.mjs` ausführen.
+## Wie es dazu kam
 
-`id` einer Aufgabe nach der Veröffentlichung nicht mehr ändern, daran hängt der Lernstand.
+Vor einer Klassenarbeit liegt bei uns zu Hause ein Stapel aus Arbeitsblättern, Mitschriften und Buchseiten auf dem Tisch. Den noch einmal durchzulesen macht wenig Spaß, und ob etwas hängen geblieben ist, weiß man danach auch nicht. Das Handy dagegen ist sowieso immer in der Hand.
 
-| Typ | Angaben |
-|---|---|
-| `wf` | `text`, `richtig` (true/false) |
-| `mc` | `frage`, `antworten` (die erste ist richtig, die App mischt) |
-| `eingabe` | `frage`, `loesung` (Liste); ein Tippfehler zählt als „fast“, mit `"genau": true` nicht |
-| `luecke` | `text` mit `{Lösung}`, `extra` (falsche Wörter) |
-| `paare` | `paare`: Liste aus `[links, rechts]` |
-| `reihe` | `frage`, `schritte` in richtiger Reihenfolge |
-| `bild` | `bild` (SVG), `teile`: `[Name, x, y]` oder `[Name, x, y, x2, y2]` |
-| `offen` | `frage`, `muster` (Stichpunkte zum Selbstvergleich) |
+Schlauzeit macht aus so einem Stapel ein Spiel. Gefragt wird das, was im Unterricht dran war. Die Aufgaben und Zeichnungen sind eigens für die App entstanden. Wo sie über den Unterricht hinausgeht, steht „Zusatzwissen“ dabei.
 
-**Vokabeln** stehen im Kapitel statt `fakten`: `"vokabeln": [["word", "Übersetzung", "Example with {}.", ["weitere gültige Antwort"]]]`. Die App macht daraus selbst Aufgaben: erst auswählen, dann schreiben. `sprache` im Thema (z. B. `en-US`) steuert die Aussprache. Beispielsätze selbst formulieren.
+## So wird geübt
 
-**Aufnahmen:** Mit `"audio": true` spielt die App `themen/<id>/audio/<wort>.mp3` (Kleinbuchstaben, alles andere wird zu `-`). Geänderte Aufnahmen brauchen einen neuen Dateinamen, weil Geräte sie dauerhaft speichern.
+- **Bunte Runde:** gemischte Aufgaben quer durch das Thema. Was noch nicht sitzt, kommt wieder dran. Nach drei richtigen Antworten in Folge gilt eine Aufgabe als gelernt.
+- **Lösungswort:** richtige Antworten decken Buchstabe für Buchstabe ein Wort auf.
+- **Paare finden:** Begriffe und Bedeutungen zusammenbringen.
+- **Probearbeit:** wie in der Schule, das Ergebnis gibt es erst am Schluss.
 
-**Version:** Einmalig `git config core.hooksPath .githooks` ausführen. Dann prüft jeder Commit die Themen und setzt einen neuen Versionsstempel. Geöffnete Apps zeigen danach auf den Startseiten „Aktualisieren“ an.
+Bei falschen Antworten zeigt die App die Lösung, oft mit einer kurzen Erklärung. Englische Vokabeln kann man sich anhören.
 
-Überall möglich: `erkl` (Erklärung nach der Antwort), `zusatz: true` (steht nicht auf den Arbeitsblättern).
-Optional je Thema: `karte` (SVG mit `<g data-k="kapitel">` als Navigation), `loesungswoerter`.
+## Themen
 
-Der Ordner ist öffentlich, sobald er veröffentlicht ist: keine Scans, Namen oder abgeschriebenen Arbeitsblatt-Texte ablegen.
+| Fach | Thema | Inhalt |
+|---|---|---|
+| Biologie | Organe und Blut | Organe von Gehirn bis Harnblase, Blut und Blutgruppen |
+| Englisch | Kids in America | Gerund und Infinitiv, Vokabeln rund um die USA |
+
+Weitere kommen dazu, sobald die nächste Arbeit ansteht.
+
+## Aufs Handy holen
+
+Die App läuft im Browser und braucht keinen App Store. Auf dem iPhone in Safari öffnen, auf „Teilen“ tippen und „Zum Home-Bildschirm“ wählen. Was einmal geladen ist, funktioniert auch ohne Internet.
+
+Es gibt keine Anmeldung und keine Werbung. Profile und Lernstand bleiben auf dem Gerät. Wer den Browserspeicher löscht, fängt deshalb von vorne an.
+
+## Eigene Themen
+
+Jedes Thema ist eine JSON-Datei. Wie man eins anlegt und prüft, steht in der [Anleitung](ANLEITUNG.md).
+
+Einen Fehler entdeckt? Dann gerne ein [Issue](https://github.com/markushohloch/schlauzeit/issues) schreiben.
