@@ -27,6 +27,10 @@ for (const t of lies('themen/index.json')) {
   const woerter = d.kapitel.flatMap(k => (k.vokabeln || []).map(v => v[0]));
   for (const w of new Set(woerter.filter((w, i) => woerter.indexOf(w) !== i))) melde(`Vokabel „${w}“ doppelt`);
   for (const k of d.kapitel) for (const v of k.vokabeln || []) if (v.length < 2 || (v[2] && !v[2].includes('{}'))) melde(`Vokabel „${v[0]}“: Übersetzung oder Lücke {} fehlt`);
+  if (d.audio) for (const w of woerter) {
+    const f = `${ordner}audio/${w.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}.mp3`;
+    if (!existsSync(new URL(f, hier))) melde(`Aufnahme fehlt: ${f}`);
+  }
   for (const k of kap) {
     if (!d.aufgaben.some(a => a.k === k) && !d.kapitel.find(x => x.id === k).vokabeln) melde(`Kapitel ${k} hat keine Aufgaben`);
     if (d.karte && !readFileSync(new URL(ordner + d.karte, hier), 'utf8').includes(`data-k="${k}"`)) melde(`Kapitel ${k} fehlt auf der Karte`);

@@ -1,5 +1,6 @@
 'use strict';
 {
+const VERSION = '2026-12-14T19:06:38'; // setzt version.mjs bei jedem Commit
 const app = document.getElementById('app');
 const LAGER = 'schlauzeit.v1';
 const ZIEL = 3; // so oft richtig in Folge, dann sitzt eine Aufgabe
@@ -9,9 +10,10 @@ const FARBEN = ['#ffd23f', '#ff9b85', '#9be0b8', '#b9c8ff'];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const fett = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
 const mische = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+let aufStart = false; // nur auf Startseiten wird „neue Version“ angezeigt
 const $ = (s, e = app) => e.querySelector(s);
 const $$ = (s, e = app) => [...e.querySelectorAll(s)];
-const zeige = html => { app.innerHTML = html; scrollTo(0, 0); };
+const zeige = html => { aufStart = false; app.innerHTML = html; scrollTo(0, 0); };
 const ZURUECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4l-8 8 8 8"/></svg>';
 const STERN = '<path d="M12 1.8l3.1 6.5 7.1.9-5.2 4.9 1.3 7.1L12 17.8l-6.3 3.4L7 14.1 1.8 9.2l7.1-.9z"/>';
 
@@ -61,17 +63,59 @@ function merke(a, wert) {
   return plus;
 }
 
-/* ---------- Aussprache ---------- */
-const sprechen = en => {
+/* ---------- Aussprache: MP3 je Vokabel, sonst Sprachausgabe des Geräts ---------- */
+const spieler = new Audio();
+const tonDatei = en => `themen/${thema.id}/audio/${en.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}.mp3`;
+const vorlesen = en => {
   if (!('speechSynthesis' in window)) return;
   const u = new SpeechSynthesisUtterance(en.replace(/\(.*?\)|…/g, '').replace(/\bsth\b/g, 'something').replace(/\bsb\b/g, 'somebody'));
   u.lang = thema.sprache || 'en-US';
-  u.rate = .9;
-  speechSynthesis.cancel();
   speechSynthesis.speak(u);
 };
+const sprechen = en => {
+  if (!thema.audio) return vorlesen(en);
+  spieler.src = tonDatei(en);
+  spieler.play().catch(e => { if (e.name !== 'AbortError') vorlesen(en); });
+};
+// Aufnahmen nach und nach holen, damit sie auch offline da sind
+async function tonVorladen() {
+  if (!thema.audio || !navigator.serviceWorker?.controller) return;
+  const dateien = thema.kapitel.flatMap(k => (k.vokabeln || []).map(v => tonDatei(v[0])));
+  try { for (const d of dateien) if (!await caches.match(d)) await fetch(d); } catch {}
+}
 const ton = en => `<button class="ton" type="button" data-ton="${esc(en)}" aria-label="${esc(en)} anhören"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 8.500a5 5 0 0 1 0 7M18.500 6a8.500 8.500 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>`;
 app.addEventListener('click', e => { const b = e.target.closest('[data-ton]'); if (b) sprechen(b.dataset.ton); });
+
+/* ---------- Neue Version ---------- */
+let neueVersion = false, geprueft = 0;
+const startseite = () => { aufStart = true; versionHinweis(); versionPruefen(); };
+async function versionPruefen() {
+  if (Date.now() - geprueft < 6e4) return;
+  geprueft = Date.now();
+  try {
+    const r = await fetch('version.json?neu=' + Date.now(), { cache: 'no-store' });
+    if (r.ok) neueVersion = (await r.json()).version !== VERSION;
+  } catch {} // offline
+  versionHinweis();
+}
+function versionHinweis() {
+  if (!aufStart || !neueVersion || $('#neuv')) return;
+  app.insertAdjacentHTML('afterbegin', '<div class="neuv" role="status"><span>Es gibt eine neue Version.</span><button id="neuv">Aktualisieren</button></div>');
+  $('#neuv').onclick = async () => {
+    $('#neuv').disabled = true;
+    $('#neuv').textContent = 'Lädt …';
+    try { // Programmdateien am Cache vorbei holen, dann neu starten; der Lernstand liegt woanders
+      const c = await caches.open('schlauzeit');
+      await Promise.all(['./', 'index.html', 'app.css', 'app.js', 'themen/index.json'].map(async u => {
+        const r = await fetch(u + '?neu=' + Date.now(), { cache: 'no-store' });
+        if (r.ok) await c.put(u, r);
+      }));
+    } catch {}
+    location.reload();
+  };
+}
+// Vom Home-Bildschirm zurückgekehrt: die App lädt dann nicht neu
+document.addEventListener('visibilitychange', () => { if (!document.hidden && aufStart) versionPruefen(); });
 
 /* ---------- Profile ---------- */
 function profile() {
@@ -80,6 +124,7 @@ function profile() {
   zeige(`<h1>Wer lernt heute?</h1>
     <div style="margin-top:16px">${lager.profile.map(p => `<button class="zeile" data-id="${esc(p.id)}"><span class="kopfbild" style="background:${esc(p.farbe)}">${esc(p.name[0].toUpperCase())}</span><span><b>${esc(p.name)}</b><span>${esc(p.stufe)}. Klasse, ${p.punkte || 0} Punkte</span></span></button>`).join('')}</div>
     <div class="unten"><button class="neben" id="neu">Neues Profil</button></div>`);
+  startseite();
   $$('[data-id]').forEach(b => b.onclick = () => { lager.aktiv = b.dataset.id; sichern(); auswahl(); });
   $('#neu').onclick = neuesProfil;
 }
@@ -114,6 +159,7 @@ function auswahl() {
     <div style="margin-top:16px">${meine.map(z).join('') || `<p>Für die ${esc(p.stufe)}. Klasse gibt es noch kein Thema.</p>`}</div>
     ${andere.length ? `<h2>Andere Klassen</h2>${andere.map(z).join('')}` : ''}
     <div class="unten"><button class="link" id="weg">Profil löschen</button></div>`);
+  startseite();
   $('#zur').onclick = profile;
   $('#weg').onclick = () => {
     if (!confirm(`Profil „${p.name}“ mit allen Punkten löschen?`)) return;
@@ -126,6 +172,7 @@ function auswahl() {
     b.disabled = true;
     try { thema = await ladeThema(b.dataset.t); } catch { b.disabled = false; alert('Das Thema konnte nicht geladen werden. Bist du online?'); return; }
     start();
+    tonVorladen();
   });
 }
 
@@ -140,6 +187,7 @@ function start() {
     <div class="reihe">${wort ? '<button class="neben" id="wort">Lösungs&shy;wort</button>' : ''}${paare.length ? '<button class="neben" id="paar">Paare finden</button>' : ''}<button class="neben" id="probe">Probe&shy;arbeit</button></div>`;
   zeige(`<div class="kopf"><button class="rund" id="zur" aria-label="Zurück">${ZURUECK}</button><b>${esc(thema.titel)}</b><span class="punkte">${ich().punkte || 0} Punkte</span></div>
     ${thema.karte ? nav + knoepfe : '<div style="height:12px"></div>' + knoepfe + nav}`);
+  startseite();
   $('#zur').onclick = auswahl;
   $$('[data-k]').forEach(g => {
     const k = thema.kapitel.find(x => x.id === g.dataset.k), p = fortschritt(k.id);

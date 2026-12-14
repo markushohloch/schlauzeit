@@ -27,6 +27,10 @@ Lern-App für das Handy. Statische Webseite ohne Build-Schritt und ohne Server. 
 
 **Vokabeln** stehen im Kapitel statt `fakten`: `"vokabeln": [["word", "Übersetzung", "Example with {}.", ["weitere gültige Antwort"]]]`. Die App macht daraus selbst Aufgaben: erst auswählen, dann schreiben. `sprache` im Thema (z. B. `en-US`) steuert die Aussprache. Beispielsätze selbst formulieren.
 
+**Aufnahmen:** Mit `"audio": true` spielt die App `themen/<id>/audio/<wort>.mp3` (Kleinbuchstaben, alles andere wird zu `-`). Geänderte Aufnahmen brauchen einen neuen Dateinamen, weil Geräte sie dauerhaft speichern.
+
+**Version:** Einmalig `git config core.hooksPath .githooks` ausführen. Dann prüft jeder Commit die Themen und setzt einen neuen Versionsstempel. Geöffnete Apps zeigen danach auf den Startseiten „Aktualisieren“ an.
+
 Überall möglich: `erkl` (Erklärung nach der Antwort), `zusatz: true` (steht nicht auf den Arbeitsblättern).
 Optional je Thema: `karte` (SVG mit `<g data-k="kapitel">` als Navigation), `loesungswoerter`.
 

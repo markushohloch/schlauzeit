@@ -108,3 +108,8 @@ label{display:block;font-weight:700;margin-bottom:6px}
 .vok{display:flex;gap:12px;align-items:center}
 .vok.ganz{margin-top:16px}
 .satz{font-size:18px;margin:-6px 0 18px;color:var(--leise)}
+
+/* Neue Version */
+.neuv{display:flex;align-items:center;gap:12px;background:var(--papier);color:var(--ink);border-radius:16px;padding:8px 8px 8px 16px;margin-bottom:12px;font-weight:600}
+.neuv span{flex:1}
+.neuv button{background:var(--gelb);font-weight:800;padding:8px 16px}

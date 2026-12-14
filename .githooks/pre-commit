@@ -1,0 +1,2 @@
+#!/bin/sh
+node pruefen.mjs && node version.mjs && git add app.js version.json

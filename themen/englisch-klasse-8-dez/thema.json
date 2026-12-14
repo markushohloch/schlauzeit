@@ -1,5 +1,5 @@
 {
-  "id": "englisch-klasse-8-dez", "titel": "Kids in America", "sprache": "en-US",
+  "id": "englisch-klasse-8-dez", "titel": "Kids in America", "sprache": "en-US", "audio": true,
   "loesungswoerter": ["DOWNTOWN","SKYSCRAPER","HOMELESS","NIGHTMARE","VACATION","POPULATION"],
   "kapitel": [
     { "id": "ger1", "titel": "Gerund: Bildung, Subjekt, Objekt", "fakten": [
